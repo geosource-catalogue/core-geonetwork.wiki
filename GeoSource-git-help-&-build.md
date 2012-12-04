@@ -1,3 +1,5 @@
+## Git
+
 ###  Checkout source code
 
 `git clone --recursive git@github.com:geosource-catalogue/core-geonetwork.git`
@@ -28,3 +30,10 @@ Create a stable branch
 `git submodule update --recursive`
 
 http://git-scm.com/book/en/Git-Tools-Submodules
+
+
+## Build
+
+Clean uri catalog web/geosource/WEB-INF/data/config/schemaplugin-uri-catalog.xml
+cd installer
+ant
