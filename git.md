@@ -25,3 +25,5 @@ Create a stable branch
 ### Submodules
 
 `git submodule update --recursive`
+
+http://git-scm.com/book/en/Git-Tools-Submodules
