@@ -21,6 +21,7 @@ Create a stable branch
 ### Local git repo config
 
 `git config color.status auto`
+`git config color.diff auto`
 
 ### Submodules
 
