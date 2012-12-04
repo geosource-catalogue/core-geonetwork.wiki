@@ -14,9 +14,6 @@ Check your remote
 
 ### GéoSource branch
 
-Create a dev branch
-`git checkout -b master`
-
 Create a stable branch
 `git checkout -b stable`
 
@@ -34,6 +31,10 @@ http://git-scm.com/book/en/Git-Tools-Submodules
 
 ## Build
 
-Clean uri catalog web/geosource/WEB-INF/data/config/schemaplugin-uri-catalog.xml
-cd installer
-ant
+clean uri catalog web/geosource/WEB-INF/data/config/schemaplugin-uri-catalog.xml if any rewriteURI are in.
+
+`mvn clean install -Penv-geosource`
+
+`cd installer`
+
+`ant`
