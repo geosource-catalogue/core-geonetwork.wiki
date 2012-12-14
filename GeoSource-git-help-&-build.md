@@ -16,7 +16,7 @@ Check your remotes
 
 Create a feature branch from master. Check you're in master
 `git branch`
-`git checkout -b feature/featureOne`
+`git checkout -b feature/featureOne upstream/master`
 The feature could be merged once finished to master.
 
 ### Local git repo config
