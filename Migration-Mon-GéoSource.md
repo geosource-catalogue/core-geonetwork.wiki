@@ -10,6 +10,8 @@
 * v2110/5-recreate-old-tables-
 * v2110/6-copy-from-tmp-
 
+See https://github.com/geosource-catalogue/core-geonetwork/tree/develop/web/src/main/webapp/WEB-INF/classes/setup/sql-geosource/migrate
+
 
 TODO: 
 * Check settings
