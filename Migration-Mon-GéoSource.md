@@ -43,8 +43,16 @@ Définir les ressources partagées :
 
 # Ajouter un noeud
 
-* web.xml
- * Ajouter le nom du noeud
+Script de création :
+
+```
+./node-mgr.sh www-data www-data geosource-1044 jdbc:postgresql://localhost:5432/db_1044 postgres 2
+```
+
+
+Configuration manuelle :
+
+Dans web.xml
  * Ajouter le servlet mapping pour le noeud
 ```
     <servlet-mapping>
@@ -52,14 +60,43 @@ Définir les ressources partagées :
         <url-pattern>/geosource-8/*</url-pattern>
     </servlet-mapping>
 ```
-* Créer config-spring-geonetwork-geosource-8.xml
+
+Dans le répertoire node-config, créer un fichier geosource-8.xml
  * Configurer la base de données
 ```
-<props>
-    <prop key="jdbcDataSource.username">www-data</prop>
-    <prop key="jdbcDataSource.password">www-data</prop>
-    <prop key="jdbcDataSource.Url">jdbc:postgresql://localhost:5432/db_8</prop>
-</props>
+<?xml version="1.0" encoding="UTF-8"?>
+<beans default-lazy-init="true"
+  xmlns="http://www.springframework.org/schema/beans"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:context="http://www.springframework.org/schema/context">
+
+    <import resource="classpath*:/config-spring-geonetwork.xml"/>
+    <import resource="../config-db/database_migration.xml"/>
+
+    <context:property-override properties-ref="geosource-8-configuration-overrides" />
+
+    <bean id="nodeInfo" class="org.fao.geonet.NodeInfo">
+        <property name="id" value="geosource-8" />
+        <property name="defaultNode" value="false" />
+    </bean>
+
+    <bean id="geosource-8-configuration-overrides"
+        class="org.springframework.beans.factory.config.PropertiesFactoryBean">
+        <property name="properties">
+            <props>
+                <prop key="jdbcDataSource.username">www-data</prop>
+                <prop key="jdbcDataSource.password">www-data</prop>
+                <prop key="jdbcDataSource.maxActive">2</prop>
+                <prop key="jdbcDataSource.maxIdle">2</prop>
+                <prop key="jdbcDataSource.initialSize">2</prop>
+                <prop key="jdbcDataSource.Url">jdbc:postgresql://localhost:5432/db_8</prop>
+            </props>
+        </property>
+    </bean>
+
+    <import resource="../config-db/postgres.xml"/>
+
+</beans>
 ```
 
 
