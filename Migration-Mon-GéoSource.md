@@ -13,7 +13,6 @@
 See https://github.com/geosource-catalogue/core-geonetwork/tree/develop/web/src/main/webapp/WEB-INF/classes/setup/sql-geosource/migrate
 
 
-TODO: 
 ## Vérification des settings
 
 La table des settings a été fortement modifiée : 
