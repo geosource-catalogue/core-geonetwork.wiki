@@ -14,8 +14,27 @@ See https://github.com/geosource-catalogue/core-geonetwork/tree/develop/web/src/
 
 
 TODO: 
-* Check settings
+## Vérification des settings
 
+La table des settings a été fortement modifiée : 
+* séparation des paramètres de l'application et de la configuration des points de moissonnage
+* changement de strucuture (suppression de l'arborescence).
+
+Il faudra faire attention à la conservation des points de moissonnage.
+
+Si des settings ne sont pas correctement migrées, la commande suivante peut être exécutée :
+
+```
+DELETE FROM settings WHERE name NOT LIKE '%/%';
+```
+
+Une autre stratégie pourrait consister à recréer la table settings.
+
+
+
+
+## Suppression des langues inutilisées
+ 
 Si conservation uniquement du français et de l'anglais : 
 ```
 
