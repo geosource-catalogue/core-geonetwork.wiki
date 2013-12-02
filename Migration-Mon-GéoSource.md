@@ -1,14 +1,20 @@
 # Migration base de données
 
-* v290/migrate/migrate-db-postgres.sql
-* v290/migrate/migrate-default.sql
-* v2100/migrate-default.sql
-* v2110/1-migrate-db-
-* v2110/2-migrate-
-* v2110/3-create-tmp-tables-
-* v2110/4-copy-to-tmp-
-* v2110/5-recreate-old-tables-
-* v2110/6-copy-from-tmp-
+
+Les scripts SQL suivant doivent être lancés dans l'ordre :
+
+```
+v290/migrate/migrate-db-postgres.sql
+v290/migrate/migrate-default.sql
+v2100/migrate-default.sql
+v2110/1-migrate-db-postgres.sql
+v2110/2-migrate-default.sql
+v2110/3-create-tmp-tables-postgres.sql
+v2110/4-copy-to-tmp-default.sql
+v2110/5-recreate-old-tables-postgres.sql
+v2110/6-copy-from-tmp-default.sql
+```
+
 
 See https://github.com/geosource-catalogue/core-geonetwork/tree/develop/web/src/main/webapp/WEB-INF/classes/setup/sql-geosource/migrate
 
