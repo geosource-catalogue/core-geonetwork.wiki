@@ -15,9 +15,19 @@ See https://github.com/geosource-catalogue/core-geonetwork/tree/develop/web/src/
 
 TODO: 
 * Check settings
-Questions:
-* Conserver uniquement le français ?
 
+Si conservation uniquement du français et de l'anglais : 
+```
+
+DELETE FROM categoriesdes WHERE langid NOT IN ('fre', 'eng');
+DELETE FROM groupsdes WHERE langid NOT IN ('fre', 'eng');
+DELETE FROM isolanguagesdes WHERE langid  NOT IN ('fre', 'eng');
+DELETE FROM operationsdes WHERE langid  NOT IN ('fre', 'eng');
+DELETE FROM regionsdes WHERE langid  NOT IN ('fre', 'eng');
+DELETE FROM statusvaluesdes WHERE langid  NOT IN ('fre', 'eng');
+DELETE FROM cswservercapabilitiesinfo WHERE langid  NOT IN ('fre', 'eng');
+DELETE FROM languages WHERE id  NOT IN ('fre', 'eng');
+```
 
 
 # Configurer l'application
