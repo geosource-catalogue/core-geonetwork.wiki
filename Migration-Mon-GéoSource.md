@@ -53,14 +53,18 @@ Définir les ressources partagées :
 
 # Ajouter un noeud
 
-Script de création :
+## Création avec le script
+
+Un script de création permet l'ajout de la configuration pour chacun des noeuds :
 
 ```
 ./node-mgr.sh www-data www-data geosource-1044 jdbc:postgresql://localhost:5432/db_1044 postgres 2
 ```
 
 
-Configuration manuelle :
+## Configuration manuelle :
+
+La configuration d'un nouveau noeud se fait en 2 étapes :
 
 Dans web.xml
  * Ajouter le servlet mapping pour le noeud
