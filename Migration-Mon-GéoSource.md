@@ -1,4 +1,3 @@
-
 # Création de base de données
 
 Les scripts SQL de création de base de données.
@@ -25,7 +24,6 @@ v2110/2-migrate-default-mongeosource.sql
 v2110/3-create-tmp-tables-postgres.sql
 v2110/4-copy-to-tmp-default.sql
 v2110/5-recreate-old-tables-postgres.sql
-v2110/6-copy-from-tmp-default.sql
 ```
 
 Les scripts sont disponibles ici : https://github.com/geosource-catalogue/core-geonetwork/tree/develop/web/src/main/webapp/WEB-INF/classes/setup/sql-geosource/migrate
