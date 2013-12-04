@@ -1,3 +1,15 @@
+
+# Création de base de données
+
+Les scripts SQL de création de base de données.
+
+```
+create-db-postgres.sql
+data-db-default.sql
+-- lang fre et eng
+-- compte carmen / mongeosource
+```
+
 # Migration base de données
 
 
@@ -17,6 +29,7 @@ v2110/6-copy-from-tmp-default.sql
 ```
 
 Les scripts sont disponibles ici : https://github.com/geosource-catalogue/core-geonetwork/tree/develop/web/src/main/webapp/WEB-INF/classes/setup/sql-geosource/migrate
+
 
 
 ## Vérification des settings
