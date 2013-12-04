@@ -20,6 +20,13 @@ Les scripts sont disponibles ici : https://github.com/geosource-catalogue/core-g
 
 ## Vérification des settings
 
+
+Vérifier la présence de moissonnage dans un catalogue
+
+```
+SELECT count(*), value FROM settings WHERE parentId = 2 GROUP BY value;
+```
+
 La table des settings a été fortement modifiée : 
 * séparation des paramètres de l'application et de la configuration des points de moissonnage
 * changement de strucuture (suppression de l'arborescence).
