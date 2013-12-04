@@ -74,7 +74,7 @@ DELETE FROM languages WHERE id  NOT IN ('fre', 'eng');
 
 # Configurer l'application
 
-Définir les ressources partagées :
+Définir les ressources partagées dans web.xml :
 
 ```
 
