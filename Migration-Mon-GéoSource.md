@@ -8,7 +8,7 @@ v290/migrate/migrate-db-postgres.sql
 v290/migrate/migrate-default.sql
 v2100/migrate-default.sql
 v2110/1-migrate-db-postgres.sql
-v2110/2-migrate-default.sql
+v2110/2-migrate-default-mongeosource.sql
 v2110/3-create-tmp-tables-postgres.sql
 v2110/4-copy-to-tmp-default.sql
 v2110/5-recreate-old-tables-postgres.sql
