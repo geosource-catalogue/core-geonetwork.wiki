@@ -80,16 +80,16 @@ Définir les ressources partagées dans web.xml :
 
 <init-param>
     <param-name>geonetwork.dir</param-name>
-    <param-value>/applications/nodes-data/data</param-value>
+    <param-value>/applications/tomcat/data/data</param-value>
     <!-- Pour chaque noeud, un répertoire /applications/nodes-data/data_<nodeId> sera créé. -->
 </init-param>
 <init-param>
     <param-name>geonetwork.schema.dir</param-name>
-    <param-value>/path/to/multinode/webapp/WEB-INF/data/config/schema_plugins</param-value>
+    <param-value>/application/tomcat/webapps/geosource/WEB-INF/data/config/schema_plugins</param-value>
 </init-param>
 <init-param>
     <param-name>geonetwork.codeList.dir</param-name>
-    <param-value>/path/to/multinode/webapp/WEB-INF/data/config/codelist</param-value>
+    <param-value>/application/tomcat/webapps/geosource/WEB-INF/data/config/codelist</param-value>
 </init-param>
 ```
 
