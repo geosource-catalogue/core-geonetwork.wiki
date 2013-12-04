@@ -15,8 +15,7 @@ v2110/5-recreate-old-tables-postgres.sql
 v2110/6-copy-from-tmp-default.sql
 ```
 
-
-See https://github.com/geosource-catalogue/core-geonetwork/tree/develop/web/src/main/webapp/WEB-INF/classes/setup/sql-geosource/migrate
+Les scripts sont disponibles ici : https://github.com/geosource-catalogue/core-geonetwork/tree/develop/web/src/main/webapp/WEB-INF/classes/setup/sql-geosource/migrate
 
 
 ## Vérification des settings
