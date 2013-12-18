@@ -93,6 +93,22 @@ Définir les ressources partagées dans web.xml :
 </init-param>
 ```
 
+Définir l'URL publique du site :
+```
+    <filter>
+        <filter-name>springSecurityFilterChain</filter-name>
+        <filter-class>jeeves.config.springutil.JeevesDelegatingFilterProxy</filter-class>
+        <init-param>
+            <param-name>loginService</param-name>
+            <param-value>j_spring_security_check</param-value>
+        </init-param>
+        <init-param>
+            <param-name>trustedHost</param-name>
+            <param-value>localhost,metadatacarmen.brgm-rec.fr</param-value>
+        </init-param>
+
+```
+
 # Ajouter un noeud
 
 ## Création avec le script
