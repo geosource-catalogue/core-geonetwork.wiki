@@ -1,4 +1,4 @@
-
+Ongoing: 
 
 * Multinode
  * Harvesting run does not work
@@ -25,3 +25,11 @@
 * Low priority
  * GeoPublisher
  * Add minor edit ?
+
+Question:
+* Online source / inline form / provide upload button ? or only in related resource
+
+
+Done:
+
+
