@@ -4,8 +4,10 @@ Ongoing:
  * Harvesting run does not work
 * Relation (Florent)
  * Mise en page
- * Source
- * Agrégats
+ * type: Source
+ * type: Agrégats
+ * type: catalogue d'attributs
+ * remettre la fonction XSL de récupération des titres
 * Bbox (Florent)
  * Projection WGS pour le stockage
  * Radio avec n Projection
