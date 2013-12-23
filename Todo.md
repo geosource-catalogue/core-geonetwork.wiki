@@ -13,6 +13,8 @@ Ongoing:
  * Radio avec n Projection
  * Bbox as point https://github.com/geonetwork/core-geonetwork/issues/275
  * Polygon from GML ?
+ * No label for input (there is placeholder) ?
+ * Multiple bboxes map overlays
 * Editor
  * Multilingual
  * INSPIRE view
