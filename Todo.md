@@ -16,8 +16,6 @@ Ongoing:
  * No label for input (there is placeholder) ?
  * Multiple bboxes map overlays
 * Editor
- * Multilingual
- * INSPIRE view
  * Add language autocompletion
  * Add country autocompletion
  * Keyword / Add autocompletion
@@ -35,5 +33,6 @@ Question:
 
 
 Done:
-
+* Multilingual
+* INSPIRE view
 
