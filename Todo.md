@@ -3,22 +3,28 @@ Ongoing:
 * Multinode
  * Harvesting run does not work
 * Relation (Florent)
- * Mise en page
+ * Mise en page (un bouton +, checkboxes are big)
  * type: Source
  * type: Agrégats
  * type: catalogue d'attributs
  * remettre la fonction XSL de récupération des titres
+ * thumbnail / upload / add desc field ?
+ * panel avec recherche de fiches / trigger search on open
+ * update to Angular1.2.6 >  [ng:cpws] Can't copy! Making copies of Window or Scope instances is not supported. sur remove
 * Bbox (Florent)
- * Projection WGS pour le stockage
- * Radio avec n Projection
+ * Projection WGS systématique pour le stockage
+ * Radio avec n projection (avec config dans l'admin)
  * Bbox as point https://github.com/geonetwork/core-geonetwork/issues/275
  * Polygon from GML ?
  * No label for input (there is placeholder) ?
- * Multiple bboxes map overlays
+ * Multiple bboxes > map overlays and wrongly placed
+ * Region list
+* Suggestion on the right panel
+* Validation report on the right panel
 * Editor
  * Add language autocompletion
  * Add country autocompletion
- * Keyword / Add autocompletion
+ * Keyword Add search on autocompletion
  * Add up and down button (by D&D ?)
  * Add datetime support
 * Tooltip 
@@ -30,7 +36,6 @@ Ongoing:
 
 Question:
 * Online source / inline form / provide upload button ? or only in related resource
-
 
 Done:
 * Multilingual
