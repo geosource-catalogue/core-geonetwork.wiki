@@ -24,7 +24,6 @@ Ongoing:
 * Editor
  * Add language autocompletion
  * Add country autocompletion
- * Keyword Add search on autocompletion
  * Add up and down button (by D&D ?)
  * Add datetime support
 * Tooltip 
@@ -40,4 +39,5 @@ Question:
 Done:
 * Multilingual
 * INSPIRE view
+* Keyword Add search on autocompletion
 
