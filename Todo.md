@@ -2,7 +2,7 @@ Ongoing:
 
 * Multinode
  * Harvesting run does not work
-* Relation (Florent)
+* Relation
  * Mise en page (un bouton +, checkboxes are big)
  * type: Source
  * type: Agrégats
@@ -11,7 +11,7 @@ Ongoing:
  * thumbnail / upload / add desc field ?
  * panel avec recherche de fiches / trigger search on open
  * update to Angular1.2.6 >  [ng:cpws] Can't copy! Making copies of Window or Scope instances is not supported. sur remove
-* Bbox (Florent)
+* Bbox
  * Projection WGS systématique pour le stockage
  * Radio avec n projection (avec config dans l'admin)
  * Bbox as point https://github.com/geonetwork/core-geonetwork/issues/275
