@@ -19,7 +19,7 @@ Ongoing:
  * Polygon from GML ?
  * No label for input (there is placeholder) ?
  * Multiple bboxes > map overlays and wrongly placed
- * Region list (from thesaurus ?) check region API from jesse
+ * Region list (from thesaurus ?) check region API http://trac.osgeo.org/geonetwork/wiki/ExtendedRegions
  * Bbox editor for DC records
 * Suggestion on the right panel
 * Validation report on the right panel
