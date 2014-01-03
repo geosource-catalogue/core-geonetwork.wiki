@@ -43,3 +43,6 @@ Done:
 * Keyword Add search on autocompletion
 * Add language autocompletion
 
+
+Bugs to fix in GN:
+* Region list only return labels in english - should return label in all available language http://localhost:8080/geonetwork/srv/eng/regions.list@json?categoryId=http://geonetwork-opensource.org/regions%23country&
