@@ -11,6 +11,7 @@ Ongoing:
  * thumbnail / upload / add desc field ?
  * panel avec recherche de fiches / trigger search on open
  * update to Angular1.2.6 >  [ng:cpws] Can't copy! Making copies of Window or Scope instances is not supported. sur remove
+ * Display panel features according to schema eg. no support for DC records
 * Bbox
  * Projection WGS systématique pour le stockage
  * Radio avec n projection (avec config dans l'admin)
