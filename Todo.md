@@ -19,11 +19,11 @@ Ongoing:
  * Polygon from GML ?
  * No label for input (there is placeholder) ?
  * Multiple bboxes > map overlays and wrongly placed
- * Region list
+ * Region list (from thesaurus ?) check region API from jesse
+ * Bbox editor for DC records
 * Suggestion on the right panel
 * Validation report on the right panel
 * Editor
- * Add language autocompletion
  * Add country autocompletion
  * Add up and down button (by D&D ?)
  * Add datetime support
@@ -41,4 +41,5 @@ Done:
 * Multilingual
 * INSPIRE view
 * Keyword Add search on autocompletion
+* Add language autocompletion
 
