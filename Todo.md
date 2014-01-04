@@ -24,7 +24,6 @@ Ongoing:
 * Suggestion on the right panel
 * Validation report on the right panel
 * Editor
- * Add up and down button (by D&D ?)
  * Add datetime support
 * Tooltip 
  * destroy before unload ?
@@ -42,6 +41,7 @@ Done:
 * Keyword Add search on autocompletion
 * Add language autocompletion
 * Add country autocompletion
+* Add up and down button
 
 
 Bugs to fix in GN:
