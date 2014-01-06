@@ -1,7 +1,5 @@
 Ongoing: 
 
-* Multinode
- * Harvesting run does not work
 * Relation
  * Mise en page (un bouton +, checkboxes are big)
  * type: Source
@@ -31,11 +29,16 @@ Ongoing:
 * Low priority
  * GeoPublisher
  * Add minor edit ?
+* How to doc ?
+
 
 Question:
 * Online source / inline form / provide upload button ? or only in related resource
 
 Done:
+
+* Multinode
+ * Harvesting run does not work
 * Multilingual
 * INSPIRE view
 * Keyword Add search on autocompletion
