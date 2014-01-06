@@ -11,6 +11,8 @@ Ongoing:
  * update to Angular1.2.6 >  [ng:cpws] Can't copy! Making copies of Window or Scope instances is not supported. sur remove
  * Display panel features according to schema eg. no support for DC records
 * Bbox
+ * change in left trigger change in bottom !
+ * tabindex
  * Projection WGS systématique pour le stockage
  * Radio avec n projection (avec config dans l'admin)
  * Bbox as point https://github.com/geonetwork/core-geonetwork/issues/275
