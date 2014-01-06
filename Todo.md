@@ -45,6 +45,7 @@ Done:
 * Add language autocompletion
 * Add country autocompletion
 * Add up and down button
+* Autogrow textarea
 
 
 Bugs to fix in GN:
