@@ -1,6 +1,7 @@
 Ongoing: 
 
 * Charger relation et validation qu'une fois l'éditeur chargé.
+* Discuss tooltip, css class prefix
 * Relation
  * Mise en page (un bouton +, checkboxes are big)
  * type: Source
