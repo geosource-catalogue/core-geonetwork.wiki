@@ -1,5 +1,6 @@
 Ongoing: 
 
+* Charger relation et validation qu'une fois l'éditeur chargé.
 * Relation
  * Mise en page (un bouton +, checkboxes are big)
  * type: Source
