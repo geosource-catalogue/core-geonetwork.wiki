@@ -5,6 +5,7 @@ Ongoing:
 * New metadata / hide group if only one
 * Relation
  * type: Agrégats
+ * Add sur le click sur le titre (pas uniquement l'icone de droite)
  * remettre la fonction XSL de récupération des titres
  * panel avec recherche de fiches / trigger search on open
  * update to Angular1.2.6 >  [ng:cpws] Can't copy! Making copies of Window or Scope instances is not supported. sur remove
