@@ -7,8 +7,6 @@ Ongoing:
  * type: Agrégats
  * Add sur le click sur le titre (pas uniquement l'icone de droite)
  * remettre la fonction XSL de récupération des titres
- * panel avec recherche de fiches / trigger search on open
- * update to Angular1.2.6 >  [ng:cpws] Can't copy! Making copies of Window or Scope instances is not supported. sur remove
  * Display panel features according to schema eg. no support for DC records
 * Bbox
  * Conf background map + proj en db
@@ -24,8 +22,7 @@ Ongoing:
  * Bbox editor for DC records
 * IE8 test and unsupported browser message
 * Check a record exist when editor loads
-* Suggestion on the right panel
-* Validation report on the right panel
+* Suggestion on the right panel: refresh form
 * Editor
  * Add datetime support
 * Tooltip 
