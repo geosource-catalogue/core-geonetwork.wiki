@@ -11,6 +11,7 @@ Ongoing:
  * update to Angular1.2.6 >  [ng:cpws] Can't copy! Making copies of Window or Scope instances is not supported. sur remove
  * Display panel features according to schema eg. no support for DC records
 * Bbox
+ * Conf background map + proj en db
  * change in left trigger change in bottom !
  * tabindex
  * Projection WGS systématique pour le stockage
