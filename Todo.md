@@ -1,8 +1,7 @@
 Ongoing: 
 
-* Charger relation et validation qu'une fois l'éditeur chargé.
-* Discuss tooltip, css class prefix
 * New metadata / hide group if only one
+* Vérifier traduction en français
 * Relation
  * type: Agrégats
  * Add sur le click sur le titre (pas uniquement l'icone de droite)
@@ -38,7 +37,8 @@ Question:
 * Online source / inline form / provide upload button ? or only in related resource
 
 Done:
-
+* Charger relation et validation qu'une fois l'éditeur chargé.
+* Discuss tooltip, css class prefix
 * Multinode
  * Harvesting run does not work
 * Multilingual
