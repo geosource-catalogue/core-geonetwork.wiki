@@ -3,7 +3,6 @@ Ongoing:
 * New metadata / hide group if only one
 * Vérifier traduction en français
 * Relation
- * type: Agrégats
  * remettre la fonction XSL de récupération des titres
  * Display panel features according to schema eg. no support for DC records
 * Bbox
