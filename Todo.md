@@ -4,10 +4,8 @@ Ongoing:
 * Vérifier traduction en français
 * Relation
  * type: Agrégats
- * Add sur le click sur le titre (pas uniquement l'icone de droite)
  * remettre la fonction XSL de récupération des titres
  * Display panel features according to schema eg. no support for DC records
- * Changer le titre des popups
 * Bbox
  * Conf background map + proj en db
  * change in left trigger change in bottom !
