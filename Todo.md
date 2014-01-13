@@ -4,7 +4,7 @@ Ongoing:
 * Vérifier traduction en français
 * Relation
  * remettre la fonction XSL de récupération des titres
- * Display panel features according to schema eg. no support for DC records
+ * Display panel features according to schema eg. no support for DC records (dbconfig per schema ?)
 * Bbox
  * Conf background map + proj en db
  * change in left trigger change in bottom !
@@ -28,7 +28,7 @@ Ongoing:
 * Low priority
  * GeoPublisher
  * Add minor edit ?
-* How to doc ?
+* How to doc ? https://github.com/geonetwork/core-geonetwork/wiki/Documentation-improvement
 
 
 Question:
