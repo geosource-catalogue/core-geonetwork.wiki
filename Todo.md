@@ -29,6 +29,7 @@ Ongoing:
 * Low priority
  * GeoPublisher
  * Add minor edit ?
+ * prefix css class .onlinesrc-container 
  * Styling : add confortable/conpact menu to choose editor layout 
 * How to doc ? https://github.com/geonetwork/core-geonetwork/wiki/Documentation-improvement
 
