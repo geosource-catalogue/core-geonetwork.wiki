@@ -17,6 +17,7 @@ Ongoing:
  * Multiple bboxes > map overlays and wrongly placed
  * Region list (from thesaurus ?) check region API http://trac.osgeo.org/geonetwork/wiki/ExtendedRegions
  * Bbox editor for DC records
+* Admin / subtemplate
 * IE8 test and unsupported browser message
 * Check a record exist when editor loads
 * Suggestion on the right panel: refresh form
