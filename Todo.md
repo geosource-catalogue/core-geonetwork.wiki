@@ -17,7 +17,6 @@ Ongoing:
 * Admin / subtemplate
 * IE8 test and unsupported browser message
 * Check a record exist when editor loads
-* Suggestion on the right panel: refresh form
 * Editor
  * Add datetime support
 * Tooltip 
