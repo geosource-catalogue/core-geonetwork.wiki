@@ -7,14 +7,11 @@ Ongoing:
  * Display panel features according to schema eg. no support for DC records (dbconfig per schema ?)
 * Bbox
  * Conf background map + proj en db
- * change in left trigger change in bottom !
- * tabindex
  * Projection WGS systématique pour le stockage
  * Radio avec n projection (avec config dans l'admin)
  * Bbox as point https://github.com/geonetwork/core-geonetwork/issues/275
  * Polygon from GML ?
  * No label for input (there is placeholder) ?
- * Multiple bboxes > map overlays and wrongly placed
  * Region list (from thesaurus ?) check region API http://trac.osgeo.org/geonetwork/wiki/ExtendedRegions
  * Bbox editor for DC records
 * Admin / subtemplate
