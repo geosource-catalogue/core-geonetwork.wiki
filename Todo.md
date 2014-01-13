@@ -1,6 +1,5 @@
 Ongoing: 
 
-* New metadata / hide group if only one
 * Vérifier traduction en français
 * Relation
  * remettre la fonction XSL de récupération des titres
@@ -25,7 +24,6 @@ Ongoing:
 * Low priority
  * GeoPublisher
  * Add minor edit ?
- * prefix css class .onlinesrc-container 
  * Styling : add confortable/conpact menu to choose editor layout 
 * How to doc ? https://github.com/geonetwork/core-geonetwork/wiki/Documentation-improvement
 
