@@ -9,7 +9,7 @@ Ongoing:
  * Projection WGS systématique pour le stockage
  * Radio avec n projection (avec config dans l'admin)
  * Bbox as point https://github.com/geonetwork/core-geonetwork/issues/275
- * Polygon from GML ?
+ * Polygon from GML ? Pas de GML dans OL3 pour le moment
  * No label for input (there is placeholder) ?
  * Region list (from thesaurus ?) check region API http://trac.osgeo.org/geonetwork/wiki/ExtendedRegions
  * Bbox editor for DC records
