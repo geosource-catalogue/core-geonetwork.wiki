@@ -28,6 +28,11 @@ OnGoing:
 * How to doc ? https://github.com/geonetwork/core-geonetwork/wiki/Documentation-improvement
 
 
+Bugs to fix in GN:
+* Region list only return labels in english - should return label in all available language http://localhost:8080/geonetwork/srv/eng/regions.list@json?categoryId=http://geonetwork-opensource.org/regions%23country&
+* Proxy NPE in develop
+
+
 Done:
 * Check a record exist when editor loads
 * Charger relation et validation qu'une fois l'éditeur chargé.
@@ -46,5 +51,3 @@ Done:
 * type: catalogue d'attributs
 * thumbnail / upload / add desc field ?
 
-Bugs to fix in GN:
-* Region list only return labels in english - should return label in all available language http://localhost:8080/geonetwork/srv/eng/regions.list@json?categoryId=http://geonetwork-opensource.org/regions%23country&
