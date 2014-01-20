@@ -1,4 +1,4 @@
-Ongoing: 
+OnGoing: 
 
 * Vérifier traduction en français
 * Relation
@@ -13,25 +13,20 @@ Ongoing:
  * No label for input (there is placeholder) ?
  * Region list (from thesaurus ?) check region API http://trac.osgeo.org/geonetwork/wiki/ExtendedRegions
  * Bbox editor for DC records
-* Admin / subtemplate
 * IE8 test and unsupported browser message
 * Editor
+ * INSPIRE view / only INSPIRE rules
  * Add datetime support
-* Admin 
- * change site URL > suggest batch process to update link
-* Tooltip 
- * destroy before unload ?
- * Improve (does not disappear always)
+* Admin / change site URL > suggest batch process to update link
+* Admin / subtemplate
 * Low priority
  * GeoPublisher
  * Cleaning old stuff
  * Add minor edit ?
  * Styling : add confortable/conpact menu to choose editor layout 
+ * Tooltip destroy before unload ?
 * How to doc ? https://github.com/geonetwork/core-geonetwork/wiki/Documentation-improvement
 
-
-Question:
-* Online source / inline form / provide upload button ? or only in related resource
 
 Done:
 * Check a record exist when editor loads
