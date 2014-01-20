@@ -18,11 +18,14 @@ Ongoing:
 * Check a record exist when editor loads
 * Editor
  * Add datetime support
+* Admin 
+ * change site URL > suggest batch process to update link
 * Tooltip 
  * destroy before unload ?
  * Improve (does not disappear always)
 * Low priority
  * GeoPublisher
+ * Cleaning old stuff
  * Add minor edit ?
  * Styling : add confortable/conpact menu to choose editor layout 
 * How to doc ? https://github.com/geonetwork/core-geonetwork/wiki/Documentation-improvement
