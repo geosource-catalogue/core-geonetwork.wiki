@@ -15,7 +15,6 @@ Ongoing:
  * Bbox editor for DC records
 * Admin / subtemplate
 * IE8 test and unsupported browser message
-* Check a record exist when editor loads
 * Editor
  * Add datetime support
 * Admin 
@@ -35,6 +34,7 @@ Question:
 * Online source / inline form / provide upload button ? or only in related resource
 
 Done:
+* Check a record exist when editor loads
 * Charger relation et validation qu'une fois l'éditeur chargé.
 * Discuss tooltip, css class prefix
 * Multinode
