@@ -2,17 +2,19 @@ OnGoing:
 
 * Vérifier traduction en français
 * Relation
- * remettre la fonction XSL de récupération des titres
+ * remettre la fonction XSL de récupération des titres (FXP)
+ * test and fix (FGN)
+ * onlinesrc list (remove protocol and set icon) (FGN)
+ * thumbanil : cross instead of 'remove'
+ * revoir le layout des popup (fixed height, and settings for pagination).
  * Display panel features according to schema eg. no support for DC records (dbconfig per schema ?)
 * Bbox
  * Conf background map + proj en db
- * Projection WGS systématique pour le stockage
- * Radio avec n projection (avec config dans l'admin)
- * Bbox as point https://github.com/geonetwork/core-geonetwork/issues/275
- * Polygon from GML ? Pas de GML dans OL3 pour le moment
- * No label for input (there is placeholder) ?
- * Region list (from thesaurus ?) check region API http://trac.osgeo.org/geonetwork/wiki/ExtendedRegions
- * Bbox editor for DC records
+ * Bbox as point https://github.com/geonetwork/core-geonetwork/issues/275 (FGN)
+ * Polygon from GML ? Pas de GML dans OL3 pour le moment (voir avec Eric)
+ * No label for input (there is placeholder) ? (FGN)
+ * Region list - Draw box, select type region, serach on focus.
+ * Bbox editor for DC records (pour plus tard)
  * Translate projection label
 * IE8 test and unsupported browser message
 * Editor
