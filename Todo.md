@@ -4,13 +4,9 @@ OnGoing:
 * Relation
  * remettre la fonction XSL de récupération des titres (FXP)
  * test and fix (FGN)
- * onlinesrc list (remove protocol and set icon) (FGN)
- * thumbanil : cross instead of 'remove'
  * revoir le layout des popup (fixed height, and settings for pagination).
  * Display panel features according to schema eg. no support for DC records (dbconfig per schema ?)
 * Bbox
- * Conf background map + proj en db
- * Bbox as point https://github.com/geonetwork/core-geonetwork/issues/275 (FGN)
  * Polygon from GML ? Pas de GML dans OL3 pour le moment (voir avec Eric)
  * No label for input (there is placeholder) ? (FGN)
  * Region list - Draw box, select type region, serach on focus.
