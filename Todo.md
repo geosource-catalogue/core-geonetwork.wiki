@@ -7,9 +7,8 @@ OnGoing:
  * revoir le layout des popup (fixed height, and settings for pagination).
  * Display panel features according to schema eg. no support for DC records (dbconfig per schema ?)
 * Bbox
- * Polygon from GML ? Pas de GML dans OL3 pour le moment (voir avec Eric)
- * No label for input (there is placeholder) ? (FGN)
- * Region list - Draw box, select type region, serach on focus.
+ * Polygon from GML ? Pas de GML dans OL3 pour le moment (voir avec Eric, attendre WKT de Tom)
+ * Region list - Draw box, select type region, serach on focus (when typehead merge https://github.com/twitter/typeahead.js/pull/390)
  * Bbox editor for DC records (pour plus tard)
  * Translate projection label
 * IE8 test and unsupported browser message
