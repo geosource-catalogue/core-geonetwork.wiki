@@ -13,6 +13,7 @@ OnGoing:
  * No label for input (there is placeholder) ?
  * Region list (from thesaurus ?) check region API http://trac.osgeo.org/geonetwork/wiki/ExtendedRegions
  * Bbox editor for DC records
+ * Translate projection label
 * IE8 test and unsupported browser message
 * Editor
  * INSPIRE view / only INSPIRE rules
