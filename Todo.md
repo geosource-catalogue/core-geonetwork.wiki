@@ -18,16 +18,19 @@ OnGoing:
 * Admin / subtemplate
 * Low priority
  * GeoPublisher
- * Cleaning old stuff
  * Add minor edit ?
  * Styling : add confortable/conpact menu to choose editor layout 
  * Tooltip destroy before unload ?
 * How to doc ? https://github.com/geonetwork/core-geonetwork/wiki/Documentation-improvement
 
 
-Bugs to fix in GN:
+GeoNetwork mini-codesprint:
+
 * Region list only return labels in english - should return label in all available language http://localhost:8080/geonetwork/srv/eng/regions.list@json?categoryId=http://geonetwork-opensource.org/regions%23country&
 * Proxy NPE in develop
+* Cleaning old UI
+
+
 
 
 Done:
