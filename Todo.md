@@ -28,6 +28,7 @@ GeoNetwork mini-codesprint:
 
 * Region list only return labels in english - should return label in all available language http://localhost:8080/geonetwork/srv/eng/regions.list@json?categoryId=http://geonetwork-opensource.org/regions%23country&
 * Proxy NPE in develop
+* Save settings on startup, lucene optimizer warning
 * Cleaning old UI
 
 
