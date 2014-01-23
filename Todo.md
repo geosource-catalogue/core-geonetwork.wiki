@@ -13,11 +13,12 @@
  * INSPIRE view / only INSPIRE rules
  * Add datetime support
 * Admin / subtemplate
-* Low priority
+* Low priority & nice to have
  * GeoPublisher
  * Add minor edit ?
  * Styling : add confortable/conpact menu to choose editor layout 
  * Tooltip destroy before unload ?
+ * Choose region type in draw bbox
 * How to doc ? https://github.com/geonetwork/core-geonetwork/wiki/Documentation-improvement
 
 
