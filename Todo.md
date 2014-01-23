@@ -34,9 +34,9 @@ java.lang.NullPointerException
 	at jeeves.config.springutil.MultiNodeAuthenticationFilter.doFilter(MultiNodeAuthenticationFilter.java:70)
 	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:342)
 	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:105)
-	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:342)
-	
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:342)	
 ```
+
 * Save settings on startup, lucene optimizer warning
 * Search / force reopen & NRT
 * Cleaning old UI
@@ -46,7 +46,10 @@ java.lang.NullPointerException
 ***
 
 
+
+
 Done:
+
 * Admin / change site URL > suggest batch process to update link
 * Display panel features according to schema eg. no support for DC records (dbconfig per schema ?)
 * Check a record exist when editor loads
