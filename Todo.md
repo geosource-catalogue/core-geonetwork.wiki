@@ -11,7 +11,6 @@
 * IE8 test and unsupported browser message
 * Editor
  * INSPIRE view / only INSPIRE rules
- * INSPIRE view / don't drop element of complex element (eg. specification)
  * Add datetime support
 * Admin / subtemplate
 * Low priority & nice to have
@@ -52,6 +51,7 @@ java.lang.NullPointerException
 
 ## Done:
 
+* INSPIRE view / don't drop element of complex element (eg. specification)
 * Admin / change site URL > suggest batch process to update link
 * Display panel features according to schema eg. no support for DC records (dbconfig per schema ?)
 * Check a record exist when editor loads
