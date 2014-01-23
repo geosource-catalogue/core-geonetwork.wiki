@@ -1,4 +1,4 @@
-OnGoing: 
+## OnGoing: 
 
 * Vérifier traduction en français
 * Relation
@@ -23,7 +23,7 @@ OnGoing:
 
 ***
 
-GeoNetwork mini-codesprint:
+## GeoNetwork mini-codesprint:
 
 * Region list only return labels in english - should return label in all available language http://localhost:8080/geonetwork/srv/eng/regions.list@json?categoryId=http://geonetwork-opensource.org/regions%23country&
 * Proxy NPE in develop also on home page
@@ -48,7 +48,7 @@ java.lang.NullPointerException
 
 
 
-Done:
+## Done:
 
 * Admin / change site URL > suggest batch process to update link
 * Display panel features according to schema eg. no support for DC records (dbconfig per schema ?)
