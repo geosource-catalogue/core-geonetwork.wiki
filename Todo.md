@@ -2,7 +2,6 @@ OnGoing:
 
 * Vérifier traduction en français
 * Relation
- * remettre la fonction XSL de récupération des titres (FXP)
  * test and fix (FGN)
  * revoir le layout des popup (fixed height, and settings for pagination).
  * Display panel features according to schema eg. no support for DC records (dbconfig per schema ?)
