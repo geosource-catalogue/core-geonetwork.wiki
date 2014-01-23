@@ -4,7 +4,6 @@ OnGoing:
 * Relation
  * test and fix (FGN)
  * revoir le layout des popup (fixed height, and settings for pagination).
- * Display panel features according to schema eg. no support for DC records (dbconfig per schema ?)
 * Bbox
  * Polygon from GML ? Pas de GML dans OL3 pour le moment (voir avec Eric, attendre WKT de Tom)
  * Region list - Draw box, select type region, serach on focus (when typehead merge https://github.com/twitter/typeahead.js/pull/390)
@@ -13,7 +12,6 @@ OnGoing:
 * Editor
  * INSPIRE view / only INSPIRE rules
  * Add datetime support
-* Admin / change site URL > suggest batch process to update link
 * Admin / subtemplate
 * Low priority
  * GeoPublisher
@@ -23,18 +21,34 @@ OnGoing:
 * How to doc ? https://github.com/geonetwork/core-geonetwork/wiki/Documentation-improvement
 
 
+***
+
 GeoNetwork mini-codesprint:
 
 * Region list only return labels in english - should return label in all available language http://localhost:8080/geonetwork/srv/eng/regions.list@json?categoryId=http://geonetwork-opensource.org/regions%23country&
-* Proxy NPE in develop
+* Proxy NPE in develop also on home page
+```
+java.lang.NullPointerException
+	at com.google.common.base.Preconditions.checkNotNull(Preconditions.java:192)
+	at com.google.common.net.PercentEscaper.escape(PercentEscaper.java:160)
+	at jeeves.config.springutil.MultiNodeAuthenticationFilter.doFilter(MultiNodeAuthenticationFilter.java:70)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:342)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:105)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:342)
+	
+```
 * Save settings on startup, lucene optimizer warning
 * Search / force reopen & NRT
 * Cleaning old UI
 
 
 
+***
+
 
 Done:
+* Admin / change site URL > suggest batch process to update link
+* Display panel features according to schema eg. no support for DC records (dbconfig per schema ?)
 * Check a record exist when editor loads
 * Charger relation et validation qu'une fois l'éditeur chargé.
 * Discuss tooltip, css class prefix
