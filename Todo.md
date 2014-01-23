@@ -11,6 +11,7 @@
 * IE8 test and unsupported browser message
 * Editor
  * INSPIRE view / only INSPIRE rules
+ * INSPIRE view / don't drop element of complex element (eg. specification)
  * Add datetime support
 * Admin / subtemplate
 * Low priority & nice to have
