@@ -5,9 +5,6 @@
  * Polygon from GML ? Pas de GML dans OL3 pour le moment (voir avec Eric, attendre WKT de Tom)
  * Region list - Draw box, select type region, serach on focus (when typehead merge https://github.com/twitter/typeahead.js/pull/390)
  * Translate projection label
-* IE8 test and unsupported browser message
- * Relation, suggestion panel / valid popup does nothing
- * Scrollspy does nothing on click
 * Editor
  * Add datetime support
  * Fix Tooltip display
@@ -38,6 +35,7 @@
 
 ## Done:
 
+* IE8 test and unsupported browser message
 * Admin / subtemplate
 * INSPIRE view / don't drop element of complex element (eg. specification)
 * Admin / change site URL > suggest batch process to update link
