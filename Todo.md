@@ -2,9 +2,7 @@
 
 * Vérifier traduction en français
 * Relation
- * test and fix (FGN)
- * display attach service for dataset only and vice versa 
- * revoir le layout des popup (fixed height, and settings for pagination).
+ * test and fix (FGN) - done
 * Bbox
  * Polygon from GML ? Pas de GML dans OL3 pour le moment (voir avec Eric, attendre WKT de Tom)
  * Region list - Draw box, select type region, serach on focus (when typehead merge https://github.com/twitter/typeahead.js/pull/390)
