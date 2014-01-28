@@ -1,8 +1,6 @@
 ## OnGoing: 
 
 * Vérifier traduction en français
-* Relation
- * test and fix (FGN) - done
 * Bbox
  * Polygon from GML ? Pas de GML dans OL3 pour le moment (voir avec Eric, attendre WKT de Tom)
  * Region list - Draw box, select type region, serach on focus (when typehead merge https://github.com/twitter/typeahead.js/pull/390)
@@ -27,17 +25,6 @@
 ## GeoNetwork mini-codesprint:
 
 * Region list only return labels in english - should return label in all available language http://localhost:8080/geonetwork/srv/eng/regions.list@json?categoryId=http://geonetwork-opensource.org/regions%23country&
-* Proxy NPE in develop also on home page
-```
-java.lang.NullPointerException
-	at com.google.common.base.Preconditions.checkNotNull(Preconditions.java:192)
-	at com.google.common.net.PercentEscaper.escape(PercentEscaper.java:160)
-	at jeeves.config.springutil.MultiNodeAuthenticationFilter.doFilter(MultiNodeAuthenticationFilter.java:70)
-	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:342)
-	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:105)
-	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:342)	
-```
-
 * Save settings on startup, lucene optimizer warning
 * Search / force reopen & NRT
 * Cleaning old UI
