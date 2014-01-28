@@ -3,6 +3,7 @@
 * Vérifier traduction en français
 * Relation
  * test and fix (FGN)
+ * display attach service for dataset only and vice versa 
  * revoir le layout des popup (fixed height, and settings for pagination).
 * Bbox
  * Polygon from GML ? Pas de GML dans OL3 pour le moment (voir avec Eric, attendre WKT de Tom)
