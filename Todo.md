@@ -14,6 +14,7 @@
  * Scrollspy does nothing on click
 * Editor
  * Add datetime support
+ * Fix Tooltip display
 * Low priority & nice to have
  * GeoPublisher
  * Add minor edit ?
