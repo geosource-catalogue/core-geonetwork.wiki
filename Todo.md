@@ -10,6 +10,8 @@
  * Region list - Draw box, select type region, serach on focus (when typehead merge https://github.com/twitter/typeahead.js/pull/390)
  * Translate projection label
 * IE8 test and unsupported browser message
+ * Relation, suggestion panel / valid popup does nothing
+ * Scrollspy does nothing on click
 * Editor
  * Add datetime support
 * Low priority & nice to have
