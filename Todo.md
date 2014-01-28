@@ -11,9 +11,7 @@
  * Translate projection label
 * IE8 test and unsupported browser message
 * Editor
- * INSPIRE view / only INSPIRE rules
  * Add datetime support
-* Admin / subtemplate
 * Low priority & nice to have
  * GeoPublisher
  * Add minor edit ?
@@ -52,6 +50,7 @@ java.lang.NullPointerException
 
 ## Done:
 
+* Admin / subtemplate
 * INSPIRE view / don't drop element of complex element (eg. specification)
 * Admin / change site URL > suggest batch process to update link
 * Display panel features according to schema eg. no support for DC records (dbconfig per schema ?)
