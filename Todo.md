@@ -25,6 +25,7 @@
 * Save settings on startup, lucene optimizer warning
 * Search / force reopen & NRT
 * Login by email
+* JS : production mode in wro4j, improve CSS compilation
 * Cleaning old UI
 * Documentation
 
