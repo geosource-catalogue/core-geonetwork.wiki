@@ -11,7 +11,7 @@
 * Low priority & nice to have
  * GeoPublisher
  * Add minor edit ?
- * Styling : add confortable/conpact menu to choose editor layout 
+ * Styling : add comfortable/cozy/compact menu to choose application layout - current looks like a comfortable mode
  * Tooltip destroy before unload ?
  * Choose region type in draw bbox
 * How to doc ? https://github.com/geonetwork/core-geonetwork/wiki/Documentation-improvement
