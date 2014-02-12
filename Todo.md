@@ -22,6 +22,7 @@
 ## GeoNetwork mini-codesprint:
 
 * Region list only return labels in english - should return label in all available language http://localhost:8080/geonetwork/srv/eng/regions.list@json?categoryId=http://geonetwork-opensource.org/regions%23country&
+* Proxy & multinode mode : http://localhost:8080/geonetwork/proxy?url=http%3A%2F%2Fwww.ifremer.fr%2Fgeonetwork%2Fsrv%2Ffr%2Fcsw%3Fservice%3DCSW%26version%3D2.0.2%26REQUEST%3DGetCapabilities
 * Save settings on startup, lucene optimizer warning
 * Search: 
  * force reopen & NRT
