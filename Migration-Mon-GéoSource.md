@@ -58,7 +58,7 @@ Définir les ressources partagées dans web.xml :
 ```
 
 
-Définir l'URL publique du site :
+Définir l'URL publique du site dans le paramètre trustedHost :
 ```
     <filter>
         <filter-name>springSecurityFilterChain</filter-name>
@@ -69,7 +69,7 @@ Définir l'URL publique du site :
         </init-param>
         <init-param>
             <param-name>trustedHost</param-name>
-            <param-value>localhost,metadatacarmen.brgm-rec.fr</param-value>
+            <param-value>localhost,metadatacarmen.brgm-rec.fr,www.mongeosource.fr</param-value>
         </init-param>
 
 ```
