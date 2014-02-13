@@ -57,12 +57,6 @@ Définir les ressources partagées dans web.xml :
 </init-param>
 ```
 
-ou 
-```
-
-JAVA_OPTS="$JAVA_OPTS -Xms512m -Xmx2048m -XX:MaxPermSize=512m -Dgeosource.schema.dir=/applications/apache-tomcat-7.0.47/webapps/geosource/WEB-INF/data/config/schemas_plugins -Dgeosource.codeList.dir=/applications/apache-tomcat-7.0.47/webapps/geosource/WEB-INF/data/config/codelist"
-
-```
 
 Définir l'URL publique du site :
 ```
