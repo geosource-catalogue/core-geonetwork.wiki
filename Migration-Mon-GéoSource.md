@@ -85,6 +85,11 @@ Définir l'URL publique du site dans le paramètre trustedHost :
 cp -fr /applications/.... /applications/tomcat/data/data_<nodeId>
 ```
 
+* copier les thésaurus
+* copier les logos
+
+
+
 
 # Ajouter un noeud
 
