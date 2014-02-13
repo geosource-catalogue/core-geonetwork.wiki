@@ -80,7 +80,8 @@ Définir l'URL publique du site :
 Un script de création permet l'ajout de la configuration pour chacun des noeuds :
 
 ```
-./node-mgr.sh www-data www-data geosource-1044 jdbc:postgresql://localhost:5432/db_1044 postgres 2
+cd geosource/WEB-INF/node-utils
+./node-mgr.sh admin_1044 xyz 1044 jdbc:postgresql://192.168.6.130:1521/db_1044_2014 postgres 2
 ```
 
 
