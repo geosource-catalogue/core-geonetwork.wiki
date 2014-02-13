@@ -82,7 +82,7 @@ Définir l'URL publique du site dans le paramètre trustedHost :
 
 
 ```
-cp -fr /applications/.... /applications/tomcat/data/data_<nodeId>
+cp -fr /applications/data/8/data/metadata_data /applications/tomcat/mongeosource-data/data_8/data/metadata_data
 ```
 
 * copier les thésaurus
