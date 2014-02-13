@@ -48,12 +48,16 @@ Définir les ressources partagées dans web.xml :
     <!-- Pour chaque noeud, un répertoire /applications/nodes-data/data_<nodeId> sera créé. -->
 </init-param>
 <init-param>
-    <param-name>geonetwork.schema.dir</param-name>
-    <param-value>/application/tomcat/webapps/geosource/WEB-INF/data/config/schema_plugins</param-value>
+    <param-name>geosource.schema.dir</param-name>
+    <param-value>/applications/tomcat/webapps/geosource/WEB-INF/data/config/schema_plugins</param-value>
 </init-param>
 <init-param>
-    <param-name>geonetwork.codeList.dir</param-name>
-    <param-value>/application/tomcat/webapps/geosource/WEB-INF/data/config/codelist</param-value>
+    <param-name>geosource.codeList.dir</param-name>
+    <param-value>/applications/tomcat/webapps/geosource/WEB-INF/data/config/codelist</param-value>
+</init-param>
+<init-param>
+    <param-name>geosource.resources.dir</param-name>
+    <param-value>/applications/tomcat/data/resources</param-value>
 </init-param>
 ```
 
@@ -73,6 +77,14 @@ Définir l'URL publique du site dans le paramètre trustedHost :
         </init-param>
 
 ```
+
+# Migration des répertoires des données
+
+
+```
+cp -fr /applications/.... /applications/tomcat/data/data_<nodeId>
+```
+
 
 # Ajouter un noeud
 
