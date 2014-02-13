@@ -100,6 +100,7 @@ Un script de création permet l'ajout de la configuration pour chacun des noeuds
 ```
 cd geosource/WEB-INF/node-utils
 ./node-mgr.sh admin_1044 xyz 1044 jdbc:postgresql://192.168.6.130:1521/db_1044_2014 postgres 2
+sed -i s/j2ee://g ../web.xml
 ```
 
 
