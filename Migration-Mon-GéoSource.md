@@ -1,6 +1,6 @@
 # Création de base de données
 
-Les scripts SQL de création de base de données.
+Les scripts SQL de création de base de données (https://github.com/geosource-catalogue/core-geonetwork/tree/develop/web/src/main/webapp/WEB-INF/classes/setup/sql/data).
 
 ```
 create-db-postgres.sql
@@ -12,64 +12,28 @@ data-db-default.sql
 # Migration base de données
 
 
-Les scripts SQL suivant doivent être lancés dans l'ordre :
+Les scripts SQL pour la migration de Mon GéoSource sont accessibles ici https://github.com/geosource-catalogue/core-geonetwork/tree/develop/web/src/main/webapp/WEB-INF/classes/setup/sql-geosource/migrate/mongeosource.
 
 ```
-v290/migrate/migrate-db-postgres.sql
-v290/migrate/migrate-default.sql
-v2100/migrate-default.sql
-v2110/1-migrate-db-postgres.sql
-v2110/2-migrate-default-mongeosource.sql
--- TODO: get harvesters
-v2110/3-create-tmp-tables-postgres.sql
-v2110/4-copy-to-tmp-default.sql
-v2110/5-recreate-old-tables-postgres.sql
+cd geosource/WEB-INF/classes/setup/sql-geosource/migrate/mongeosource
+./mongeosource-migration.sh admin_1044 db_1044_2014 192.168.6.130 1521
 ```
-
-Les scripts sont disponibles ici : https://github.com/geosource-catalogue/core-geonetwork/tree/develop/web/src/main/webapp/WEB-INF/classes/setup/sql-geosource/migrate
-
-
 
 ## Vérification des settings
 
-
-Vérifier la présence de moissonnage dans un catalogue
-
-```
-SELECT count(*), value FROM settings WHERE parentId = 2 GROUP BY value;
-```
-
 La table des settings a été fortement modifiée : 
 * séparation des paramètres de l'application et de la configuration des points de moissonnage
-* changement de strucuture (suppression de l'arborescence).
+* changement de structure (suppression de l'arborescence).
 
-Il faudra faire attention à la conservation des points de moissonnage.
+Une table contient une sauvegarde les settings initiales (SettingsBackup).
 
-Si des settings ne sont pas correctement migrées, la commande suivante peut être exécutée :
-
-```
-DELETE FROM settings WHERE name NOT LIKE '%/%';
-```
-
-Une autre stratégie pourrait consister à recréer la table settings.
-
+La migration consiste en la création d'une nouvelle table settings avec les valeurs par défaut de GéoSource. Les points de moissonnages sont migrés dans la table HarvesterSettings mais il sera important de valider les points de moissonnage après migration via l'interface. Le nom, l'identifiant, l'hôte et le port sont récupérés de la configuration du noeud. 
 
 
 
 ## Suppression des langues inutilisées
  
-Si conservation uniquement du français et de l'anglais : 
-```
-
-DELETE FROM categoriesdes WHERE langid NOT IN ('fre', 'eng');
-DELETE FROM groupsdes WHERE langid NOT IN ('fre', 'eng');
-DELETE FROM isolanguagesdes WHERE langid  NOT IN ('fre', 'eng');
-DELETE FROM operationsdes WHERE langid  NOT IN ('fre', 'eng');
-DELETE FROM regionsdes WHERE langid  NOT IN ('fre', 'eng');
-DELETE FROM statusvaluesdes WHERE langid  NOT IN ('fre', 'eng');
-DELETE FROM cswservercapabilitiesinfo WHERE langid  NOT IN ('fre', 'eng');
-DELETE FROM languages WHERE id  NOT IN ('fre', 'eng');
-```
+Lors de la migration seul le français et l'anglais sont conservés.
 
 
 # Configurer l'application
