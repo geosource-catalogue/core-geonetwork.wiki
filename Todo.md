@@ -16,13 +16,25 @@
 
 ## GeoNetwork mini-codesprint:
 
-* Region list only return labels in english - should return label in all available language http://localhost:8080/geonetwork/srv/eng/regions.list@json?categoryId=http://geonetwork-opensource.org/regions%23country&
-* Proxy & multinode mode : http://localhost:8080/geonetwork/proxy?url=http%3A%2F%2Fwww.ifremer.fr%2Fgeonetwork%2Fsrv%2Ffr%2Fcsw%3Fservice%3DCSW%26version%3D2.0.2%26REQUEST%3DGetCapabilities
-* Save settings on startup, lucene optimizer warning
-* Search: 
- * force reopen & NRT
- * cache suggestion
-* Login by email
+To be reviewed with Jesse:
+* Proxy / does not work on multinode - trigger node change warning. proxy/* should not pass through spring security filter chain ? 
+* Login / Migration encodage mot de passe admin_
+
+
+Other actions:
+* Edition / default tab
+* Edition / style autocompletion mots clés all inputs use bootstrap form-control and typeahead should not
+* Edition / datetime
+* Edition / bbox / zoom to extent when region selected
+* Edition / contact / masque popup ne disparait pas 
+* Login / wrong password redirect to default node (not to srv) SimpleUrlLogoutSuccessHandler add home?node=1001
+* schématron / à vérifier (Etienne)
+* Statistique / Requête dans les stats - exception
+* Region API / list only return labels in english - should return label in all available language http://localhost:8080/geonetwork/srv/eng/regions.list@json?categoryId=http://geonetwork-opensource.org/regions%23country&
+* Search / improve performance (requested for Sextant also) 
+ * force reopen & NRT : we can't use NRT when changing status, deleting record, creating record in order to get changes directly in the UI. But not using it slown down the search. It could be nice to force a reopen after some actions.
+ * cache suggestion ? (eg. in Sextant suggestion for themes takes time)
+* Login / Login by email
 * JS : 
  * production mode in wro4j, 
  * improve CSS compilation
@@ -30,9 +42,7 @@
  * use cache for angular templates https://github.com/geoadmin/mf-geoadmin3/blob/master/src/TemplateCacheModule.mako.js
  * organize commons service/directives (move, rename etc..)
 * Cleaning old UI
-* Documentation
-
-
+* Documentation / readthedocs, doxia, doc js
 
 ***
 
