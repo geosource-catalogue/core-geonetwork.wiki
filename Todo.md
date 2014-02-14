@@ -1,18 +1,3 @@
-## OnGoing: 
-
-* Bbox
- * Polygon from GML ? Pas de GML dans OL3 pour le moment (voir avec Eric, attendre WKT de Tom)
- * Region list - Draw box, select type region, serach on focus (when typehead merge https://github.com/twitter/typeahead.js/pull/390)
- * Translate projection label
-* Editor
- * Add datetime support
-* Low priority & nice to have
- * Add minor edit ?
- * Styling : add comfortable/cozy/compact menu to choose application layout - current looks like a comfortable mode
-* How to doc ? https://github.com/geonetwork/core-geonetwork/wiki/Documentation-improvement
-
-
-***
 
 ## GeoNetwork mini-codesprint:
 
@@ -47,7 +32,18 @@ Other actions:
 ***
 
 
+## OnGoing: 
 
+* Bbox
+ * Polygon from GML ? Pas de GML dans OL3 pour le moment (voir avec Eric, attendre WKT de Tom)
+ * Region list - Draw box, select type region, serach on focus (when typehead merge https://github.com/twitter/typeahead.js/pull/390)
+ * Translate projection label
+* Editor
+ * Add datetime support
+* Low priority & nice to have
+ * Add minor edit ?
+ * Styling : add comfortable/cozy/compact menu to choose application layout - current looks like a comfortable mode
+* How to doc ? https://github.com/geonetwork/core-geonetwork/wiki/Documentation-improvement
 
 ## Done:
 
