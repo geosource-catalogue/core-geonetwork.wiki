@@ -3,7 +3,6 @@
 
 Other actions:
 * CFV editor
-* Edition / default tab
 * Edition / style autocompletion mots clés all inputs use bootstrap form-control and typeahead should not
 * Edition / bbox / zoom to extent when region selected
 * Edition / contact / masque popup ne disparait pas 
