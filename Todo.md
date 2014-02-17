@@ -3,7 +3,6 @@
 
 Other actions:
 * Edition / style autocompletion mots clés all inputs use bootstrap form-control and typeahead should not
-* Edition / contact / masque popup ne disparait pas 
 * **JE** Login / wrong password redirect to default node (not to srv) SimpleUrlLogoutSuccessHandler add home?node=1001
 * schématron / à vérifier (Etienne)
 * Statistique / Requête dans les stats - exception
