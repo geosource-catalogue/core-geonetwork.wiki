@@ -2,6 +2,7 @@
 
 
 Other actions:
+* Harvester / Fao does not work
 * Edition / style autocompletion mots clés all inputs use bootstrap form-control and typeahead should not
 * schématron / à vérifier (Etienne)
 * Statistique / Requête dans les stats - exception
