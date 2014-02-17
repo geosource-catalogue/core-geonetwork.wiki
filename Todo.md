@@ -2,7 +2,6 @@
 
 
 Other actions:
-* CFV editor
 * Edition / style autocompletion mots clés all inputs use bootstrap form-control and typeahead should not
 * Edition / contact / masque popup ne disparait pas 
 * **JE** Login / wrong password redirect to default node (not to srv) SimpleUrlLogoutSuccessHandler add home?node=1001
@@ -12,7 +11,6 @@ Other actions:
 * **JE:** Search / improve performance (requested for Sextant also) 
  * force reopen & NRT : we can't use NRT when changing status, deleting record, creating record in order to get changes directly in the UI. But not using it slown down the search. It could be nice to force a reopen after some actions.
  * cache suggestion ? (eg. in Sextant suggestion for themes takes time)
-* Login / Login by email
 * JS : 
  * production mode in wro4j, 
  * improve CSS compilation
@@ -39,6 +37,9 @@ Other actions:
 
 ## Done:
 
+
+* Login / Login by email
+* CFV editor
 * Edition / bbox / zoom to extent when region selected
 * Proxy / does not work on multinode - trigger node change warning. proxy/* should not pass through spring security filter chain ? 
 * Login / Migration encodage mot de passe admin_
