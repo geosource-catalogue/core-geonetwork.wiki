@@ -1,9 +1,5 @@
 ## GeoNetwork mini-codesprint:
 
-To be reviewed with Jesse (patch available):
-* Proxy / does not work on multinode - trigger node change warning. proxy/* should not pass through spring security filter chain ? 
-* Login / Migration encodage mot de passe admin_
-
 
 Other actions:
 * CFV editor
@@ -46,7 +42,8 @@ Other actions:
 
 ## Done:
 
-
+* Proxy / does not work on multinode - trigger node change warning. proxy/* should not pass through spring security filter chain ? 
+* Login / Migration encodage mot de passe admin_
 * Edition / datetime
 * IE8 test and unsupported browser message
 * Admin / subtemplate
