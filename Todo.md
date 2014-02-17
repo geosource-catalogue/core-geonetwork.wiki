@@ -6,11 +6,11 @@ Other actions:
 * Edition / style autocompletion mots clés all inputs use bootstrap form-control and typeahead should not
 * Edition / bbox / zoom to extent when region selected
 * Edition / contact / masque popup ne disparait pas 
-* `JE:` Login / wrong password redirect to default node (not to srv) SimpleUrlLogoutSuccessHandler add home?node=1001
+* **JE** Login / wrong password redirect to default node (not to srv) SimpleUrlLogoutSuccessHandler add home?node=1001
 * schématron / à vérifier (Etienne)
 * Statistique / Requête dans les stats - exception
-* `JE:` Region API / list only return labels in english - should return label in all available language http://localhost:8080/geonetwork/srv/eng/regions.list@json?categoryId=http://geonetwork-opensource.org/regions%23country&
-* `JE:` Search / improve performance (requested for Sextant also) 
+* **JE** Region API / list only return labels in english - should return label in all available language http://localhost:8080/geonetwork/srv/eng/regions.list@json?categoryId=http://geonetwork-opensource.org/regions%23country&
+* **JE:** Search / improve performance (requested for Sextant also) 
  * force reopen & NRT : we can't use NRT when changing status, deleting record, creating record in order to get changes directly in the UI. But not using it slown down the search. It could be nice to force a reopen after some actions.
  * cache suggestion ? (eg. in Sextant suggestion for themes takes time)
 * Login / Login by email
