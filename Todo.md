@@ -8,7 +8,6 @@ To be reviewed with Jesse (patch available):
 Other actions:
 * Edition / default tab
 * Edition / style autocompletion mots clés all inputs use bootstrap form-control and typeahead should not
-* Edition / datetime
 * Edition / bbox / zoom to extent when region selected
 * Edition / contact / masque popup ne disparait pas 
 * Login / wrong password redirect to default node (not to srv) SimpleUrlLogoutSuccessHandler add home?node=1001
@@ -46,6 +45,8 @@ Other actions:
 
 ## Done:
 
+
+* Edition / datetime
 * IE8 test and unsupported browser message
 * Admin / subtemplate
 * INSPIRE view / don't drop element of complex element (eg. specification)
