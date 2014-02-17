@@ -4,7 +4,6 @@
 Other actions:
 * CFV editor
 * Edition / style autocompletion mots clés all inputs use bootstrap form-control and typeahead should not
-* Edition / bbox / zoom to extent when region selected
 * Edition / contact / masque popup ne disparait pas 
 * **JE** Login / wrong password redirect to default node (not to srv) SimpleUrlLogoutSuccessHandler add home?node=1001
 * schématron / à vérifier (Etienne)
@@ -39,6 +38,7 @@ Other actions:
 
 ## Done:
 
+* Edition / bbox / zoom to extent when region selected
 * Proxy / does not work on multinode - trigger node change warning. proxy/* should not pass through spring security filter chain ? 
 * Login / Migration encodage mot de passe admin_
 * Edition / datetime
