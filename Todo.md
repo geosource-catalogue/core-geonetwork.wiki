@@ -14,9 +14,6 @@ Other actions:
 * **JE:** Search / improve performance (requested for Sextant also) 
  * cache suggestion ? (eg. in Sextant suggestion for themes takes time)
 * JS : 
- * production mode in wro4j, 
- * improve CSS compilation
- * minify lib with apps to have 1 file only.
  * use cache for angular templates https://github.com/geoadmin/mf-geoadmin3/blob/master/src/TemplateCacheModule.mako.js
  * organize commons service/directives (move, rename etc..)
  * protractor tests
