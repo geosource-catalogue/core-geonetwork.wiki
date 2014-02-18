@@ -19,6 +19,8 @@ Other actions:
  * organize commons service/directives (move, rename etc..)
  * protractor tests
 * Cleaning old UI
+* Cleaning angular code
+ * Remove searchmanager.register used for old pagination
 * Documentation / readthedocs, doxia, doc js
 
 ***
