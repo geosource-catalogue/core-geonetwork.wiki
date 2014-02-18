@@ -1,5 +1,8 @@
 ## GeoNetwork mini-codesprint:
 
+Tests BRGM
+* 
+
 
 Other actions:
 * Rename sample group as private ? so user don't have to rename the default group - ask on IRC ?
