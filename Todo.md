@@ -8,6 +8,7 @@ Other actions:
 * Create child of record
 * scrollspy firefox / tooltip toggle
 * thesaurus / vue INSPIRE / init
+* vue INSPIRE / template field / champ à droite du label
 * Rename sample group as private ? so user don't have to rename the default group - ask on IRC ?
 * Drop old style logos ? and add others ? - ask on IRC ?
 * Edition / style autocompletion mots clés all inputs use bootstrap form-control and typeahead should not
