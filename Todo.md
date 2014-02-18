@@ -2,7 +2,7 @@
 
 
 Other actions:
-* Harvester / Fao does not work
+* Rename sample group as private ? so user don't have to rename the default group - ask on IRC ?
 * Edition / style autocompletion mots clés all inputs use bootstrap form-control and typeahead should not
 * schématron / à vérifier (Etienne)
 * Statistique / Requête dans les stats - exception
