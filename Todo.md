@@ -1,11 +1,6 @@
 ## GeoNetwork mini-codesprint:
 
-Tests BRGM
-* 
-
-
 Other actions:
-* Create child of record
 * scrollspy firefox / tooltip toggle
 * Rename sample group as private ? so user don't have to rename the default group - ask on IRC ?
 * Drop old style logos ? and add others ? - ask on IRC ?
