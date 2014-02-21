@@ -113,7 +113,7 @@ Dans web.xml
 ```
     <servlet-mapping>
         <servlet-name>gn-servlet</servlet-name>
-        <url-pattern>/geosource-8/*</url-pattern>
+        <url-pattern>/1042/*</url-pattern>
     </servlet-mapping>
 ```
 
