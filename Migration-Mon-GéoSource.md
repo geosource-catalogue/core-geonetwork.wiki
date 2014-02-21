@@ -44,20 +44,20 @@ Définir les ressources partagées dans web.xml :
 
 <init-param>
     <param-name>geonetwork.dir</param-name>
-    <param-value>/applications/tomcat/data/data</param-value>
+    <param-value>/applications/apache-tomcat-7.0.47/data/data</param-value>
     <!-- Pour chaque noeud, un répertoire /applications/nodes-data/data_<nodeId> sera créé. -->
 </init-param>
 <init-param>
     <param-name>geosource.schema.dir</param-name>
-    <param-value>/applications/tomcat/webapps/geosource/WEB-INF/data/config/schema_plugins</param-value>
+    <param-value>/applications/apache-tomcat-7.0.47/webapps/geosource/WEB-INF/data/config/schema_plugins</param-value>
 </init-param>
 <init-param>
     <param-name>geosource.codeList.dir</param-name>
-    <param-value>/applications/tomcat/webapps/geosource/WEB-INF/data/config/codelist</param-value>
+    <param-value>/applications/apache-tomcat-7.0.47/webapps/geosource/WEB-INF/data/config/codelist</param-value>
 </init-param>
 <init-param>
     <param-name>geosource.resources.dir</param-name>
-    <param-value>/applications/tomcat/data/resources</param-value>
+    <param-value>/applications/apache-tomcat-7.0.47/data/resources</param-value>
 </init-param>
 ```
 
