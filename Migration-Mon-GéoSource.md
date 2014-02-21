@@ -53,7 +53,7 @@ Définir les ressources partagées dans web.xml :
 </init-param>
 <init-param>
     <param-name>geosource.codeList.dir</param-name>
-    <param-value>/applications/data/codelist</param-value>
+    <param-value>/applications/apache-tomcat-7.0.47/data/codelist</param-value>
 </init-param>
 <init-param>
     <param-name>geosource.resources.dir</param-name>
