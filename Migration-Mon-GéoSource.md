@@ -53,13 +53,15 @@ Définir les ressources partagées dans web.xml :
 </init-param>
 <init-param>
     <param-name>geosource.codeList.dir</param-name>
-    <param-value>/applications/apache-tomcat-7.0.47/webapps/geosource/WEB-INF/data/config/codelist</param-value>
+    <param-value>/applications/data/codelist</param-value>
 </init-param>
 <init-param>
     <param-name>geosource.resources.dir</param-name>
     <param-value>/applications/apache-tomcat-7.0.47/data/resources</param-value>
 </init-param>
 ```
+
+* copier les thésaurus /applications/data/codelist
 
 
 Définir l'URL publique du site dans le paramètre trustedHost :
@@ -85,7 +87,6 @@ Définir l'URL publique du site dans le paramètre trustedHost :
 cp -fr /applications/data/8/data/metadata_data /applications/tomcat/mongeosource-data/data_8/data/metadata_data
 ```
 
-* copier les thésaurus
 * copier les logos
 
 
