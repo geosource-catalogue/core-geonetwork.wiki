@@ -154,15 +154,3 @@ Dans le répertoire node-config, créer un fichier geosource-8.xml
 
 </beans>
 ```
-
-
-
-# Ajouter un compte de test
-
-```
-
-INSERT INTO Users (id, username, password, name, surname, profile, kind, organisation, security, authtype) VALUES  (111,'admin','46e44386069f7cf0d4f2a420b9a2383a612f316e2024b0fe84052b0b96c479a23e8a0be8b90fb8c2','admin','admin',0,'','','','');
-INSERT INTO Address (id, address, city, country, state, zip) VALUES  (111, '', '', '', '', '');
-INSERT INTO UserAddress (userid, addressid) VALUES  (111, 111);
-```
-
