@@ -155,3 +155,28 @@ Dans le répertoire node-config, créer un fichier geosource-8.xml
 
 </beans>
 ```
+
+
+# FAQ
+
+### Exception au lancement "write.lock" ?
+
+```
+java.lang.RuntimeException: org.apache.lucene.store.LockObtainFailedException: Lock obtain timed out: NativeFSLock@/applications/apache-tomcat-7.0.47/data/data_1043/index/taxonomy/write.lock
+```
+
+* Arrêter le serveur
+* Supprimer les write.lock
+```
+find . -name write.lock -exec rm -fr {} \;
+```
+* Relancer.
+
+### Les bases de données sont-elles bien migrées ?
+
+* Vérifier la version de la table Settings:
+
+```
+for db in `psql -qAt -U www-data -c "SELECT datname FROM pg_database WHERE datname like 'db%' AND datistemplate = false;" postgres` ; do echo "Check version in $db"; psql -U www-data -c "SELECT value FROM settings WHERE name = 'system/platform/version'" $db ; done
+
+```
