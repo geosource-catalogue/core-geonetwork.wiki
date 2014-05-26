@@ -1,6 +1,7 @@
 # Création des noeuds
 
-cf. https://github.com/geonetwork/core-geonetwork/wiki/Multinodes-mode
+* Proposal GeoNetwork https://github.com/geonetwork/core-geonetwork/wiki/Multinodes-mode
+* Tests réalisés (avec quelques métriques) : https://github.com/geosource-catalogue/core-geonetwork/issues/1
 
 # Tests mémoire
 
