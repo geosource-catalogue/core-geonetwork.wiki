@@ -5,7 +5,7 @@
 
 # Tests mémoire
 
-* jvisualvm
+* jvisualvm (http://docs.oracle.com/javase/7/docs/technotes/guides/visualvm/)
 
 
 
