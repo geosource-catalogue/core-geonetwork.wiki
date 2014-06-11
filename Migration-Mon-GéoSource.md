@@ -144,8 +144,8 @@ Dans le répertoire node-config, créer un fichier geosource-8.xml
                 <prop key="jdbcDataSource.username">www-data</prop>
                 <prop key="jdbcDataSource.password">www-data</prop>
                 <prop key="jdbcDataSource.maxActive">2</prop>
-                <prop key="jdbcDataSource.maxIdle">2</prop>
-                <prop key="jdbcDataSource.initialSize">2</prop>
+                <prop key="jdbcDataSource.maxIdle">0</prop>
+                <prop key="jdbcDataSource.initialSize">0</prop>
                 <prop key="jdbcDataSource.Url">jdbc:postgresql://localhost:5432/db_8</prop>
             </props>
         </property>
