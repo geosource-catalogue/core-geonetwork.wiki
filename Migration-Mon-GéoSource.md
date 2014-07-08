@@ -61,7 +61,7 @@ Définir les ressources partagées dans web.xml :
 </init-param>
 ```
 
-* copier les thésaurus /applications/data/codelist
+* copier les thésaurus /applications/apache-tomcat-7.0.47/data/codelist
 
 
 Définir l'URL publique du site dans le paramètre trustedHost :
