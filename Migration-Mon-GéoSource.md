@@ -1,5 +1,7 @@
 # Compiler l'application
 
+## Compiler GéoSource
+
 ```
 git clone git@github.com:geosource-catalogue/core-geonetwork.git
 cd core-geonetwork
@@ -12,13 +14,21 @@ mvn clean install -DskipTests
 
 Si des problèmes de compilation portent sur le module web-ui-docs (observé sous windows), désactiver le module :
 ```
-mvn clean install -DskipTests -Penv-brgm -pl -web-ui-docs
+mvn clean install -DskipTests -pl -web-ui-docs
 ```
 
 TODO:
 
 * geoserver (missing deps)
 
+## Compiler MonGéoSource
+
+Une branche spécifique est disponible pour compiler le WAR de MonGéoSource préconfiguré https://github.com/geosource-catalogue/core-geonetwork/tree/mongeosource. Pour la compiler :
+
+```
+git checkout mongeosource
+mvn clean install -DskipTests -Penv-brgm -pl -web-ui-docs
+```
 
 # Lancer GéoSource avec maven et Jetty
 
