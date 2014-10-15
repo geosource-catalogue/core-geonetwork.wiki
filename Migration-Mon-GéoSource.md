@@ -10,8 +10,13 @@ export MAVEN_OPTS="-Xmx1024M -XX:MaxPermSize=1024M"
 mvn clean install -DskipTests
 ```
 
+Si des problèmes de compilation portent sur le module web-ui-docs (observé sous windows), désactiver le module :
+```
+mvn clean install -DskipTests -Penv-brgm -pl -web-ui-docs
+```
+
 TODO:
-* pb node+grunt sous windows
+
 * geoserver (missing deps)
 
 
