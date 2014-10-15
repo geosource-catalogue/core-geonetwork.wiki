@@ -1,3 +1,29 @@
+# Compiler l'application
+
+```
+git clone git@github.com:geosource-catalogue/core-geonetwork.git
+cd core-geonetwork
+git submodule init
+git submodule update
+cp -R maven_repo/* ~/.m2/repository/.
+export MAVEN_OPTS="-Xmx1024M -XX:MaxPermSize=1024M"
+mvn clean install -DskipTests
+```
+
+TODO:
+* pb node+grunt sous windows
+* geoserver (missing deps)
+
+
+# Lancer GéoSource avec maven et Jetty
+
+
+```
+cd web 
+mvn jetty:run -Penv-dev
+```
+
+
 # Création de base de données
 
 Les scripts SQL de création de base de données (https://github.com/geosource-catalogue/core-geonetwork/tree/develop/web/src/main/webapp/WEB-INF/classes/setup/sql/data).
