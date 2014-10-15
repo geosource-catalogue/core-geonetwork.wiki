@@ -39,6 +39,11 @@ mvn jetty:run -Penv-dev
 ```
 
 
+# Déployer MonGéoSource
+
+Renommer web/target/geonetwork.war en geosource.war et le publier dans Tomcat webapps.
+
+
 # Création de base de données
 
 Les scripts SQL de création de base de données (https://github.com/geosource-catalogue/core-geonetwork/tree/develop/web/src/main/webapp/WEB-INF/classes/setup/sql/data).
@@ -141,8 +146,7 @@ Un script de création permet l'ajout de la configuration pour chacun des noeuds
 
 ```
 cd geosource/WEB-INF/node-utils
-./node-mgr.sh admin_1044 xyz 1044 jdbc:postgresql://192.168.6.130:1521/db_1044_2014 postgres 2
-sed -i s/j2e://g ../web.xml
+./node-mgr.sh admin_1044 xyz 1044 jdbc:postgresql://192.168.6.130:1521/db_1044 postgres 2
 ```
 
 
