@@ -222,6 +222,12 @@ find . -name write.lock -exec rm -fr {} \;
 * Vérifier la version de la table Settings:
 
 ```
-for db in `psql -qAt -U www-data -c "SELECT datname FROM pg_database WHERE datname like 'db%' AND datistemplate = false;" postgres` ; do echo "Check version in $db"; psql -U www-data -c "SELECT value FROM settings WHERE name = 'system/platform/version'" $db ; done
+for db in `psql -qAt \
+  -c "SELECT datname FROM pg_database WHERE datname like 'db%' AND datistemplate = false;" postgres` ; \
+do \
+  echo "Check version in $db"; \
+  psql -c "SELECT value FROM settings WHERE name = 'system/platform/version'" $db ; \
+  psql -c "SELECT value FROM settings WHERE name = 'system/site/siteId'" $db ; \
+done
 
 ```
