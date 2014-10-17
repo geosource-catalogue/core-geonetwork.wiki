@@ -231,3 +231,19 @@ do \
 done
 
 ```
+
+
+### Problème Java 6
+
+Si
+```
+
+java.lang.UnsupportedClassVersionError: jeeves/config/springutil/JeevesContextLoaderListener : Unsupported major.minor version 51.0 (unable to load class jeeves.config.springutil.JeevesContextLoaderListener)
+        at org.apache.catalina.loader.WebappClassLoader.findClassInternal(WebappClassLoader.java:2961)
+        at org.apache.catalina.loader.WebappClassLoader.findClass(WebappClassLoader.java:1210)
+        at org.apache.catalina.loader.WebappClassLoader.loadClass(WebappClassLoader.java:1690)
+        at org.apache.catalina.loader.WebappClassLoader.loadClass(WebappClassLoader.java:1571)
+        at org.apache.catalina.core.DefaultInstanc
+```
+
+Vérifier que Java 7 est bien configuré pour le JAVA_HOME
