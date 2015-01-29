@@ -87,24 +87,23 @@ Lors de la migration seul le français et l'anglais sont conservés.
 Définir les ressources partagées dans web.xml :
 
 ```
-
 <init-param>
-    <param-name>geonetwork.dir</param-name>
-    <param-value>/applications/tomcat7/data/data</param-value>
-    <!-- Pour chaque noeud, un répertoire /applications/nodes-data/data_<nodeId> sera créé. -->
-</init-param>
-<init-param>
-    <param-name>geosource.schema.dir</param-name>
-    <param-value>/applications/tomcat7/webapps/geosource/WEB-INF/data/config/schema_plugins</param-value>
-</init-param>
-<init-param>
-    <param-name>geosource.codelist.dir</param-name>
-    <param-value>/applications/tomcat7/data/codelist</param-value>
-</init-param>
-<init-param>
-    <param-name>geosource.resources.dir</param-name>
-    <param-value>/applications/tomcat7/data/resources</param-value>
-</init-param>
+		    <param-name>geonetwork.dir</param-name>
+		    <param-value>/applications/geosource/data/data</param-value>
+		    <!-- Pour chaque noeud, un répertoire /applications/nodes-data/data_<nodeId> sera créé. -->
+		</init-param>
+		<init-param>
+		    <param-name>geosource.schema.dir</param-name>
+		    <param-value>/applications/geosource/tomcat/webapps/geosource/WEB-INF/data/config/schema_plugins</param-value>
+		</init-param>
+		<init-param>
+		    <param-name>geosource.codeList.dir</param-name>
+		    <param-value>/applications/geosource/tomcat/webapps/geosource/WEB-INF/data/codelist</param-value>
+		</init-param>
+		<init-param>
+		    <param-name>geosource.resources.dir</param-name>
+		    <param-value>/applications/geosource/tomcat/webapps/geosource/WEB-INF/data/resources</param-value>
+		</init-param>
 ```
 
 * copier les thésaurus /applications/apache-tomcat-7.0.47/data/codelist
