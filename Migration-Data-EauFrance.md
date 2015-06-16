@@ -86,15 +86,8 @@ select * from metadata where data like '%FRA_Dat%'
 
 Cette section indique les changements pour les différents services utilisés par le back.
 
-* Accès aux fiches / Remplacer
-```
-http://data.eaufrance.fr/geosource/apps/search/#uuid=
-```
-Par
-```
-http://data.eaufrance.fr/geosource/srv/eng/catalog.search#/metadata/6d27151b-5a74-4d3c-914e-8df2081bc857
-```
 
+## CSW
 
 * Accès au service CSW / Pas de changement
 ```
@@ -102,41 +95,36 @@ http://data.eaufrance.fr/geosource/srv/fre/csw
 http://data.eaufrance.fr/geosource/srv/fre/csw-publication
 ```
 
+## Connexion, utilisateurs et groupes
 
 * Authentification / Pas de changement
 ```
 http://data.eaufrance.fr/geosource/j_spring_security_check
 ```
 
-* Page d'accueil / Possible mais plus simple d'utiliser http://data.eaufrance.fr/geosource/
-```
-http://data.eaufrance.fr/geosource/srv/fre/home
-```
 
-* Thésaurus / Pas de changement mais il est préférable de remplacer
+* Information sur l'utilisateur / Remplacer
 ```
-http://data.eaufrance.fr/geosource/srv/fre/xml.thesaurus.getList
+http://data.eaufrance.fr/geosource/srv/fre/xml.info?type=me"
 ```
 par
-```
-http://data.eaufrance.fr/geosource/srv/fre/thesaurus
-```
-car le service xml.thesaurus.getList sera supprimer dans des versions futures. La réponse du service ne présente que des éléments en plus.
 
-
+```
+http://data.eaufrance.fr/geosource/srv/fre/info?type=me"
+```
 
 * Liste des groupes 
  * Remplacer l'URL du service
 ```
-http://data.eaufrance.fr/geosourcesrv/fre/xml.info?type=groups
+http://data.eaufrance.fr/geosource/srv/fre/xml.info?type=groups
 ```
 par
 ```
-http://localhost:8080/geonetwork/srv/fre/info?type=groupsIncludingSystemGroups
+http://data.eaufrance.fr/geosource/srv/fre/info?type=groupsIncludingSystemGroups
 ```
 ou
 ```
-http://localhost:8080/geonetwork/srv/fre/info?type=groups
+http://data.eaufrance.fr/geosource/srv/fre/info?type=groups
 ```
  * Changement de format dans la réponse: 
 ```
@@ -153,24 +141,63 @@ est maintenant (ie. "groups" avec un "s")
 <name>GUEST</name>
 ```
 
+## Thésaurus
+
+* Page d'accueil / Possible mais plus simple d'utiliser http://data.eaufrance.fr/geosource/
+```
+http://data.eaufrance.fr/geosource/srv/fre/home
+```
+
+* Thésaurus / Pas de changement mais il est préférable de remplacer
+```
+http://data.eaufrance.fr/geosource/srv/fre/xml.thesaurus.getList
+```
+par
+```
+http://data.eaufrance.fr/geosource/srv/fre/thesaurus
+```
+car le service xml.thesaurus.getList sera supprimé dans une version future. La réponse du service ne présente que des éléments en plus.
+
+
+
+* Recherche de mots clés / Remplacer 
+```
+http://data.eaufrance.fr/geosource/srv/fre/xml.search.keywords?pNewSearch=true&pTypeSearch=1&pMode=searchBox&pKeyword=*&pThesauri=external.theme.sie.typologie.milieu
+```
+par
+```
+http://data.eaufrance.fr/geosource/srv/fre/keywords?pNewSearch=true&pTypeSearch=1&pMode=searchBox&pKeyword=*&pThesauri=external.theme.sie.typologie.milieu
+```
+car le service xml.search.keywords sera supprimé dans une version future.
+
+
+## Gestion des fiches 
+
+
+
+* Accès aux fiches / Remplacer
+```
+http://data.eaufrance.fr/geosource/apps/search/#uuid=
+```
+Par
+```
+http://data.eaufrance.fr/geosource/srv/eng/catalog.search#/metadata/6d27151b-5a74-4d3c-914e-8df2081bc857
+```
+
+
+* Publication des fiches
 
 ```
-recupererListeMotCleThesaurus :
-urlGeosource
-+ "srv/fre/xml.search.keywords?pNewSearch=true" 
-+ "&pTypeSearch=1" 
-+ "&pMode=searchBox" 
-+ "&pKeyword=*" 
-+ "&pThesauri=" + cle);
-publierFiche : 
-urlGeosource + "srv/fre/metadata.admin?"+droits+"&_1_0=on&uuid=" + id
+http://data.eaufrance.fr/geosource/srv/fre/metadata.admin?"+droits+"&_1_0=on&uuid=" + id
+http://data.eaufrance.fr/geosource/srv/fre/metadata.admin?"+droits+"&uuid=" + id
 
-depublierFiche :
-urlGeosource + "srv/fre/metadata.admin?"+droits+"&uuid=" + id
+```
 
-recupererUtilisateurGeosource :
-urlGeosource + "srv/fre/xml.info?type=me"
 
+
+* Indicateurs
+
+```
 recupererListeIndicateurs :
 urlGeosource + "srv/fre/q?fast=index&summaryOnly=true"
 
@@ -185,3 +212,6 @@ URL des services cf class : OpenData-Referentiel\src\main\java\fr\brgm\geosource
 
 
 ```
+
+
+A noter, tous les services peuvent être appellé avec un paramètre en plus "_content_type=json" pour obtenir une réponse au format JSON si besoin.
