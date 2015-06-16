@@ -90,42 +90,25 @@ Cette section indique les changements pour les différents services utilisés pa
 ## CSW
 
 * Accès au service CSW / Pas de changement
-```
-http://data.eaufrance.fr/geosource/srv/fre/csw
-http://data.eaufrance.fr/geosource/srv/fre/csw-publication
-```
+ * http://data.eaufrance.fr/geosource/srv/fre/csw
+ * http://data.eaufrance.fr/geosource/srv/fre/csw-publication
 
 ## Connexion, utilisateurs et groupes
 
 * Authentification / Pas de changement
-```
-http://data.eaufrance.fr/geosource/j_spring_security_check
-```
+ * http://data.eaufrance.fr/geosource/j_spring_security_check
 
 
 * Information sur l'utilisateur / Remplacer
-```
-http://data.eaufrance.fr/geosource/srv/fre/xml.info?type=me
-```
-par
-```
-http://data.eaufrance.fr/geosource/srv/fre/info?type=me"
-```
+ * http://data.eaufrance.fr/geosource/srv/fre/xml.info?type=me
+ * par http://data.eaufrance.fr/geosource/srv/fre/info?type=me"
 
 
 * Liste des groupes 
  * Remplacer l'URL du service
-```
-http://data.eaufrance.fr/geosource/srv/fre/xml.info?type=groups
-```
-par
-```
-http://data.eaufrance.fr/geosource/srv/fre/info?type=groupsIncludingSystemGroups
-```
-ou
-```
-http://data.eaufrance.fr/geosource/srv/fre/info?type=groups
-```
+  * http://data.eaufrance.fr/geosource/srv/fre/xml.info?type=groups
+  * par http://data.eaufrance.fr/geosource/srv/fre/info?type=groupsIncludingSystemGroups
+  * ou http://data.eaufrance.fr/geosource/srv/fre/info?type=groups
  * Changement de format dans la réponse: 
 ```
 <info>
@@ -144,31 +127,17 @@ est maintenant (ie. "groups" avec un "s")
 ## Thésaurus
 
 * Page d'accueil / Possible mais plus simple d'utiliser http://data.eaufrance.fr/geosource/
-```
-http://data.eaufrance.fr/geosource/srv/fre/home
-```
+ * http://data.eaufrance.fr/geosource/srv/fre/home
 
 * Thésaurus / Pas de changement mais il est préférable de remplacer
-```
-http://data.eaufrance.fr/geosource/srv/fre/xml.thesaurus.getList
-```
-par
-```
-http://data.eaufrance.fr/geosource/srv/fre/thesaurus
-```
-car le service xml.thesaurus.getList sera supprimé dans une version future. La réponse du service ne présente que des éléments en plus.
+ * http://data.eaufrance.fr/geosource/srv/fre/xml.thesaurus.getList
+ * par http://data.eaufrance.fr/geosource/srv/fre/thesaurus car le service xml.thesaurus.getList sera supprimé dans une version future. La réponse du service ne présente que des éléments en plus.
 
 
 
 * Recherche de mots clés / Remplacer 
-```
-http://data.eaufrance.fr/geosource/srv/fre/xml.search.keywords?pNewSearch=true&pTypeSearch=1&pMode=searchBox&pKeyword=*&pThesauri=external.theme.sie.typologie.milieu
-```
-par
-```
-http://data.eaufrance.fr/geosource/srv/fre/keywords?pNewSearch=true&pTypeSearch=1&pMode=searchBox&pKeyword=*&pThesauri=external.theme.sie.typologie.milieu
-```
-car le service xml.search.keywords sera supprimé dans une version future.
+ * http://data.eaufrance.fr/geosource/srv/fre/xml.search.keywords?pNewSearch=true&pTypeSearch=1&pMode=searchBox&pKeyword=*&pThesauri=external.theme.sie.typologie.milieu
+ * par http://data.eaufrance.fr/geosource/srv/fre/keywords?pNewSearch=true&pTypeSearch=1&pMode=searchBox&pKeyword=*&pThesauri=external.theme.sie.typologie.milieu car le service xml.search.keywords sera supprimé dans une version future.
 
 
 ## Gestion des fiches 
@@ -176,50 +145,31 @@ car le service xml.search.keywords sera supprimé dans une version future.
 
 
 * Accès aux fiches / Remplacer
-```
-http://data.eaufrance.fr/geosource/apps/search/#uuid=
-```
-Par
-```
-http://data.eaufrance.fr/geosource/srv/eng/catalog.search#/metadata/6d27151b-5a74-4d3c-914e-8df2081bc857
-```
-
+ * http://data.eaufrance.fr/geosource/apps/search/#uuid=
+ * Par http://data.eaufrance.fr/geosource/srv/eng/catalog.search#/metadata/6d27151b-5a74-4d3c-914e-8df2081bc857
 
 * Publication des fiches / Remplacer
-```
-http://data.eaufrance.fr/geosource/srv/fre/metadata.admin?"+droits+"&_1_0=on&uuid=" + id
-http://data.eaufrance.fr/geosource/srv/fre/metadata.admin?"+droits+"&uuid=" + id
-```
-par 
-```
-http://data.eaufrance.fr/geosource/srv/fre/md.publish?ids=1074
-http://data.eaufrance.fr/geosource/srv/fre/md.unpublish?ids=1074
-```
+ * http://data.eaufrance.fr/geosource/srv/fre/metadata.admin?"+droits+"&_1_0=on&uuid=" + id
+ * http://data.eaufrance.fr/geosource/srv/fre/metadata.admin?"+droits+"&uuid=" + id
+ * par http://data.eaufrance.fr/geosource/srv/fre/md.publish?ids=1074 et http://data.eaufrance.fr/geosource/srv/fre/md.unpublish?ids=1074
 
 ### Divers
 
 * Indicateurs / Pas de changement
-```
-http://data.eaufrance.fr/geosource/srv/fre/q?fast=index&summaryOnly=true"
-```
+ * http://data.eaufrance.fr/geosource/srv/fre/q?fast=index&summaryOnly=true"
  * TODO: Vérifier la liste des facettes ?
 
 
 * Liste des langues / Pas de changement
-```
-http://data.eaufrance.fr/geosourcesrv/fre/isolanguages
-```
+ * http://data.eaufrance.fr/geosourcesrv/fre/isolanguages
 
 * Fils RSS
 
 Spécifiquement pour dataEauFrance, consommé par le Front Office (data.eaufrance.fr), il y a ce service  (mail de N.Dhuygelaere du 10/04/2015) : 
-```
-http://www.data.eaufrance.fr/geosource/srv/fre/rss.latest?georss=simplepoint
-```
-A remplacer par 
-```
-http://www.data.eaufrance.fr/geosource/srv/fre/rss.search?sortBy=changeDate?georss=simplepoint
-```
+* http://www.data.eaufrance.fr/geosource/srv/fre/rss.latest?georss=simplepoint
+* A remplacer par http://www.data.eaufrance.fr/geosource/srv/fre/rss.search?sortBy=changeDate?georss=simplepoint
+
+
 Note: il y a une redirection.
 
 
