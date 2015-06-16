@@ -105,13 +105,13 @@ http://data.eaufrance.fr/geosource/j_spring_security_check
 
 * Information sur l'utilisateur / Remplacer
 ```
-http://data.eaufrance.fr/geosource/srv/fre/xml.info?type=me"
+http://data.eaufrance.fr/geosource/srv/fre/xml.info?type=me
 ```
 par
-
 ```
 http://data.eaufrance.fr/geosource/srv/fre/info?type=me"
 ```
+
 
 * Liste des groupes 
  * Remplacer l'URL du service
@@ -185,32 +185,48 @@ http://data.eaufrance.fr/geosource/srv/eng/catalog.search#/metadata/6d27151b-5a7
 ```
 
 
-* Publication des fiches
-
+* Publication des fiches / Remplacer
 ```
 http://data.eaufrance.fr/geosource/srv/fre/metadata.admin?"+droits+"&_1_0=on&uuid=" + id
 http://data.eaufrance.fr/geosource/srv/fre/metadata.admin?"+droits+"&uuid=" + id
-
+```
+par 
+```
+http://data.eaufrance.fr/geosource/srv/fre/md.publish?ids=1074
+http://data.eaufrance.fr/geosource/srv/fre/md.unpublish?ids=1074
 ```
 
+### Divers
 
-
-* Indicateurs
-
+* Indicateurs / Pas de changement
 ```
-recupererListeIndicateurs :
-urlGeosource + "srv/fre/q?fast=index&summaryOnly=true"
+http://data.eaufrance.fr/geosource/srv/fre/q?fast=index&summaryOnly=true"
+```
+ * TODO: Vérifier la liste des facettes ?
 
-rechercherCodeEtLabelLangueISO :
-urlGeosource + "srv/fre/isolanguages
 
-2/ 
-Spécifiquement pour dataEauFrance, consommé par le Front Office (data.eaufrance.fr), il y a ce service : http://www.data.eaufrance.fr/geosource/srv/fre/rss.latest?georss=simplepoint (mail de N.Dhuygelaere du 10/04/2015)
-Spécifiquement pour data BRGM : 
+* Liste des langues / Pas de changement
+```
+http://data.eaufrance.fr/geosourcesrv/fre/isolanguages
+```
+
+* Fils RSS
+
+Spécifiquement pour dataEauFrance, consommé par le Front Office (data.eaufrance.fr), il y a ce service  (mail de N.Dhuygelaere du 10/04/2015) : 
+```
+http://www.data.eaufrance.fr/geosource/srv/fre/rss.latest?georss=simplepoint
+```
+A remplacer par 
+```
+http://www.data.eaufrance.fr/geosource/srv/fre/rss.search?sortBy=changeDate?georss=simplepoint
+```
+Note: il y a une redirection.
+
+
+* Spécifiquement pour data BRGM : 
+```
 Stat nombre fiches par user : OpenData-Application\GeoSource\config-statistics.xml
 URL des services cf class : OpenData-Referentiel\src\main\java\fr\brgm\geosource\csw\client\impl\CatalogImpl.java
-
-
 ```
 
 
@@ -219,6 +235,7 @@ A noter, tous les services peuvent être appellé avec un paramètre en plus "_c
 
 # Requête eXalead
 
+A vérifier lors de la mise en recette.
 
 ```
 SELECT id, uuid, data AS xmlContent FROM geosource.metadata m INNER JOIN geosource.operationallowed op ON (m.id = op.metadataid) WHERE op.groupid = 1 AND op.operationid=0 AND cast((xpath('/gmd:MD_Metadata/gmd:hierarchyLevel/gmd:MD_ScopeCode/@codeListValue',xmlparse(DOCUMENT data),ARRAY[['gmd','http://www.isotc211.org/2005/gmd'] ]))[1] AS text) != 'service'
