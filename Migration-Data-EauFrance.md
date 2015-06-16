@@ -215,3 +215,32 @@ URL des services cf class : OpenData-Referentiel\src\main\java\fr\brgm\geosource
 
 
 A noter, tous les services peuvent être appellé avec un paramètre en plus "_content_type=json" pour obtenir une réponse au format JSON si besoin.
+
+
+# Requête eXalead
+
+
+```
+SELECT id, uuid, data AS xmlContent FROM geosource.metadata m INNER JOIN geosource.operationallowed op ON (m.id = op.metadataid) WHERE op.groupid = 1 AND op.operationid=0 AND cast((xpath('/gmd:MD_Metadata/gmd:hierarchyLevel/gmd:MD_ScopeCode/@codeListValue',xmlparse(DOCUMENT data),ARRAY[['gmd','http://www.isotc211.org/2005/gmd'] ]))[1] AS text) != 'service'
+
+SELECT id FROM geosource.metadata m INNER JOIN geosource.operationallowed op ON (m.id = op.metadataid) WHERE op.groupid = 1 AND op.operationid=0 AND cast((xpath('/gmd:MD_Metadata/gmd:hierarchyLevel/gmd:MD_ScopeCode/@codeListValue',xmlparse(DOCUMENT data),ARRAY[ ['gmd','http://www.isotc211.org/2005/gmd'] ]))[1] AS text) != 'service'
+
+SELECT id, uuid, data AS xmlcontent FROM geosource.metadata WHERE id=$id
+
+Service meta données de service (plateforme de publication = « carmen like »)
+SELECT id, uuid, data AS xmlContent FROM geosource.metadata m INNER JOIN geosource.operationallowed op ON (m.id = op.metadataid) WHERE op.groupid = 1 AND op.operationid=0 AND cast((xpath('/gmd:MD_Metadata/gmd:hierarchyLevel/gmd:MD_ScopeCode/@codeListValue',xmlparse(DOCUMENT data),ARRAY[ ['gmd','http://www.isotc211.org/2005/gmd'] ]))[1] AS text) = 'service'
+
+SELECT id FROM geosource.metadata m INNER JOIN geosource.operationallowed op ON (m.id = op.metadataid) WHERE op.groupid = 1 AND op.operationid=0 AND cast((xpath('/gmd:MD_Metadata/gmd:hierarchyLevel/gmd:MD_ScopeCode/@codeListValue',xmlparse(DOCUMENT data),ARRAY[ ['gmd','http://www.isotc211.org/2005/gmd'] ]))[1] AS text) = 'service'
+
+SELECT id, uuid, data AS xmlcontent FROM geosource.metadata WHERE id=$id
+```
+
+# Pour DataEauFrance : 
+
+```
+SELECT id, data AS xmlContent FROM geosource.metadata m INNER JOIN geosource.operationallowed op ON (m.id = op.metadataid) WHERE op.groupid = 1 AND op.operationid=0 AND cast((xpath('/gmd:MD_Metadata/gmd:hierarchyLevel/gmd:MD_ScopeCode/@codeListValue',xmlparse(DOCUMENT data),ARRAY[ ['gmd','http://www.isotc211.org/2005/gmd'] ]))[1] AS text) != 'service'
+
+SELECT id FROM geosource.metadata m INNER JOIN geosource.operationallowed op ON (m.id = op.metadataid) WHERE op.groupid = 1 AND op.operationid=0 AND cast((xpath('/gmd:MD_Metadata/gmd:hierarchyLevel/gmd:MD_ScopeCode/@codeListValue',xmlparse(DOCUMENT data),ARRAY[ ['gmd','http://www.isotc211.org/2005/gmd'] ]))[1] AS text) != 'service'
+
+SELECT id, data AS xmlcontent FROM geosource.metadata WHERE id=$id
+```
