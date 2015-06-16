@@ -86,19 +86,75 @@ select * from metadata where data like '%FRA_Dat%'
 
 Cette section indique les changements pour les différents services utilisés par le back.
 
+* Accès aux fiches / Remplacer
+```
+http://data.eaufrance.fr/geosource/apps/search/#uuid=
+```
+Par
+```
+http://data.eaufrance.fr/geosource/srv/eng/catalog.search#/metadata/6d27151b-5a74-4d3c-914e-8df2081bc857
+```
+
+
+* Accès au service CSW / Pas de changement
+```
+http://data.eaufrance.fr/geosource/srv/fre/csw
+http://data.eaufrance.fr/geosource/srv/fre/csw-publication
+```
+
+
+* Authentification / Pas de changement
+```
+http://data.eaufrance.fr/geosource/j_spring_security_check
+```
+
+* Page d'accueil / Possible mais plus simple d'utiliser http://data.eaufrance.fr/geosource/
+```
+http://data.eaufrance.fr/geosource/srv/fre/home
+```
+
+* Thésaurus / Pas de changement mais il est préférable de remplacer
+```
+http://data.eaufrance.fr/geosource/srv/fre/xml.thesaurus.getList
+```
+par
+```
+http://data.eaufrance.fr/geosource/srv/fre/thesaurus
+```
+car le service xml.thesaurus.getList sera supprimer dans des versions futures. La réponse du service ne présente que des éléments en plus.
+
+
+
+* Liste des groupes 
+ * Remplacer l'URL du service
+```
+http://data.eaufrance.fr/geosourcesrv/fre/xml.info?type=groups
+```
+par
+```
+http://localhost:8080/geonetwork/srv/fre/info?type=groupsIncludingSystemGroups
+```
+ou
+```
+http://localhost:8080/geonetwork/srv/fre/info?type=groups
+```
+ * Changement de format dans la réponse: 
+```
+<info>
+<group>
+<group id="-1">
+<name>GUEST</name>
+```
+est maintenant (ie. "groups" avec un "s")
+```
+<info>
+<groups>
+<group id="-1">
+<name>GUEST</name>
+```
+
 
 ```
-1/ Les URL GeoSource que l’application back utilise :
-http://data.eaufrance.fr/geosource/apps/search/#uuid=
-srv/fre/csw
-srv/fre/csw-publication
-j_spring_security_check
-srv/fre/home
-srv/fre/xml.thesaurus.getList
-
-initialiserGroupeDefaut :
-srv/fre/xml.info?type=groups
-
 recupererListeMotCleThesaurus :
 urlGeosource
 + "srv/fre/xml.search.keywords?pNewSearch=true" 
