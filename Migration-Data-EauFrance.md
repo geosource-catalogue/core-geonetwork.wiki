@@ -4,7 +4,7 @@
 * Branche : geosource-odata
 
 
-# Compilation
+# Compilation de l'application
 
 ```
 git clone git@github.com:geosource-catalogue/core-geonetwork.git
@@ -18,6 +18,7 @@ mvn clean install -DskipTests
 ```
 
 Si des problèmes de compilation portent sur le module web-ui-docs (observé sous windows), désactiver le module :
+
 ```
 mvn clean install -DskipTests -pl -web-ui-docs
 ```
@@ -25,7 +26,17 @@ mvn clean install -DskipTests -pl -web-ui-docs
 
 # Base de données
 
-* https://github.com/geosource-catalogue/core-geonetwork/blob/geosource-odata/web/src/main/webapp/WEB-INF/classes/setup/sql-odata/migrate.sql
+* Sauvegarder
+* Configurer la connexion à la base de données
+ * Le type de base de données est défini ici https://github.com/geosource-catalogue/core-geonetwork/blob/geosource-odata/web/src/main/webapp/WEB-INF/config-node/srv.xml#L22
+ * La connexion là https://github.com/geosource-catalogue/core-geonetwork/blob/geosource-odata/web/src/main/webapp/WEB-INF/config-db/jdbc.properties
+
+Pour procéder à la migration des bases de données de la version précédente, utiliser le script suivant : https://github.com/geosource-catalogue/core-geonetwork/blob/geosource-odata/web/src/main/webapp/WEB-INF/classes/setup/sql-odata/migrate.sql
+
+**Lancer l'application après la migration de la base de données**.
+
+
+
 
 # Configuration LDAP
 
@@ -40,7 +51,40 @@ https://github.com/geosource-catalogue/core-geonetwork/blob/geosource-odata/web/
 Le profil de l'utilisateur est renseigné dans l'attribut **description** de l'utilisateur LDAP. La correspondance des profils est définie ici : https://github.com/geosource-catalogue/core-geonetwork/blob/geosource-odata/web/src/main/webapp/WEB-INF/config-security/config-security-ldap.xml#L84
 
 
+
+
+## Migrer les fiches ISO19139 profil France vers ISO19139
+
+Vérifier la présence de fiche dans le profil France : http://localhost:8080/geonetwork/srv/eng/q?_schema=iso19139.fra&_isTemplate=y%20or%20n&fast=index
+
+Supprimer ou migrer les fiches. Dans le cas de la migration :
+
+* Sauvegarder la base !
+* Se connecter avec un compte Admin
+* Rechercher toutes les fiches à traiter (eg. schema iso19139.fra) http://localhost:8080/geonetwork/srv/eng/q?_schema=iso19139.fra&_isTemplate=y or n&summaryOnly=true
+* Selectionner tout http://localhost:8080/geonetwork/srv/eng/metadata.select?selected=add-all
+* Exécuter http://localhost:8080/geonetwork/srv/eng/metadata.batch.processing?process=to19139
+* Progress report http://localhost:8080/geonetwork/srv/eng/metadata.batch.processing.report
+* Attendre la fin
+* En base de donnée
+
+```
+UPDATE metadata SET schemaid = 'iso19139' WHERE schemaid = 'iso19139.fra';
+```
+
+Vérifier la migration
+```
+select * from metadata where data like '%FRA_Dat%'
+```
+
+
+* Dans l'administration du catalogue, réindexer le contenu.
+
+
+
 # Services utilisés par le Back Office
+
+Cette section indique les changements pour les différents services utilisés par le back.
 
 
 ```
