@@ -211,3 +211,28 @@ SELECT id FROM geosource.metadata m INNER JOIN geosource.operationallowed op ON 
 
 SELECT id, data AS xmlcontent FROM geosource.metadata WHERE id=$id
 ```
+
+
+## Stats
+
+```
+<service name="stat.userProduct">
+42	
+            <output sheet="statistics/user-product.xsl">
+43	
+                <call name="userProduct" class="jeeves.services.db.Select">
+44	
+                    <param name="db" value="main-db"/>
+45	
+                    <param name="query"
+46	
+                        value="select count(owner) as total, username from metadata as m INNER JOIN users as u ON m.owner = u.id group by owner, username order by total desc"
+47	
+                    />
+48	
+                </call>
+49	
+            </output>
+50	
+        </service>
+```
