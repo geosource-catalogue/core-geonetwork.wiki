@@ -23,6 +23,7 @@ Si des problèmes de compilation portent sur le module web-ui-docs (observé sou
 mvn clean install -DskipTests -pl -web-ui-docs
 ```
 
+Le WAR est également disponible ici: http://file.titellus.net/geosource/3.0.x/
 
 # Base de données
 
