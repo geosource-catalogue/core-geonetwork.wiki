@@ -113,14 +113,14 @@ Cette section indique les changements pour les différents services utilisés pa
  * Changement de format dans la réponse: 
 ```
 <info>
-<group>
+<groups>
 <group id="-1">
 <name>GUEST</name>
 ```
-est maintenant (ie. "groups" avec un "s")
+est maintenant (ie. "group" sans "s")
 ```
 <info>
-<groups>
+<group>
 <group id="-1">
 <name>GUEST</name>
 ```
