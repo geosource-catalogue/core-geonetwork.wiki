@@ -162,6 +162,14 @@ getThesaurusKeywords.setHeader("Accept", "text/plain");
 Option suivante ne fonctionne pas car pas d'id interne côté back
  * par http://data.eaufrance.fr/geosource/srv/fre/md.publish?ids=1074 et http://data.eaufrance.fr/geosource/srv/fre/md.unpublish?ids=1074
 
+
+### Transferts de privilèges
+
+* Remplacer xml.ownership.editors par admin.ownership.editors (fait dans CatalogImpl)
+* Remplacer xml.ownership.groups par admin.ownership.groups (fait dans CatalogImpl)
+* Remplacer xml.ownership.transfer par admin.ownership.transfer (fait dans CatalogImpl)
+
+ 
 ### Divers
 
 * Indicateurs / Pas de changement
