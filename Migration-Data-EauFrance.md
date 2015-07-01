@@ -135,7 +135,11 @@ est maintenant (ie. "group" sans "s")
  * http://data.eaufrance.fr/geosource/srv/fre/xml.thesaurus.getList
  * par http://data.eaufrance.fr/geosource/srv/fre/thesaurus car le service xml.thesaurus.getList sera supprimé dans une version future. La réponse du service ne présente que des éléments en plus.
 
+Ajouter 
 
+```
+getThesaurusKeywords.setHeader("Accept", "text/plain");
+```
 
 * Recherche de mots clés / Remplacer (fait dans CatalogImpl.java)
  * http://data.eaufrance.fr/geosource/srv/fre/xml.search.keywords?pNewSearch=true&pTypeSearch=1&pMode=searchBox&pKeyword=*&pThesauri=external.theme.sie.typologie.milieu
