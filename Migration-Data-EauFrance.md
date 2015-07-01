@@ -157,6 +157,9 @@ getThesaurusKeywords.setHeader("Accept", "text/plain");
 * Publication des fiches / Remplacer (fait dans CatalogImpl.java)
  * http://data.eaufrance.fr/geosource/srv/fre/metadata.admin?"+droits+"&_1_0=on&uuid=" + id
  * http://data.eaufrance.fr/geosource/srv/fre/metadata.admin?"+droits+"&uuid=" + id
+ * http://data.eaufrance.fr/geosource/srv/fre/md.privileges.update?"+droits+"&uuid=" + id
+
+Option suivante ne fonctionne pas car pas d'id interne côté back
  * par http://data.eaufrance.fr/geosource/srv/fre/md.publish?ids=1074 et http://data.eaufrance.fr/geosource/srv/fre/md.unpublish?ids=1074
 
 ### Divers
