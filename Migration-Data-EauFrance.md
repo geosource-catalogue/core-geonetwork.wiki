@@ -100,7 +100,7 @@ Cette section indique les changements pour les différents services utilisés pa
  * http://data.eaufrance.fr/geosource/j_spring_security_check
 
 
-* Information sur l'utilisateur / Remplacer
+* Information sur l'utilisateur / Remplacer (fait dans CatalogImpl.java)
  * http://data.eaufrance.fr/geosource/srv/fre/xml.info?type=me
  * par http://data.eaufrance.fr/geosource/srv/fre/info?type=me"
 
@@ -110,7 +110,7 @@ Cette section indique les changements pour les différents services utilisés pa
   * http://data.eaufrance.fr/geosource/srv/fre/xml.info?type=groups
   * par http://data.eaufrance.fr/geosource/srv/fre/info?type=groupsIncludingSystemGroups
   * ou http://data.eaufrance.fr/geosource/srv/fre/info?type=groups
- * Changement de format dans la réponse: 
+ * Changement de format dans la réponse (fait dans GroupDigester.java) : 
 ```
 <info>
 <groups>
@@ -125,18 +125,19 @@ est maintenant (ie. "group" sans "s")
 <name>GUEST</name>
 ```
 
+
 ## Thésaurus
 
 * Page d'accueil / Possible mais plus simple d'utiliser http://data.eaufrance.fr/geosource/
  * http://data.eaufrance.fr/geosource/srv/fre/home
 
-* Thésaurus / Pas de changement mais il est préférable de remplacer
+* Thésaurus / Pas de changement mais il est préférable de remplacer (fait dans CatalogImpl.java)
  * http://data.eaufrance.fr/geosource/srv/fre/xml.thesaurus.getList
  * par http://data.eaufrance.fr/geosource/srv/fre/thesaurus car le service xml.thesaurus.getList sera supprimé dans une version future. La réponse du service ne présente que des éléments en plus.
 
 
 
-* Recherche de mots clés / Remplacer 
+* Recherche de mots clés / Remplacer (fait dans CatalogImpl.java)
  * http://data.eaufrance.fr/geosource/srv/fre/xml.search.keywords?pNewSearch=true&pTypeSearch=1&pMode=searchBox&pKeyword=*&pThesauri=external.theme.sie.typologie.milieu
  * par http://data.eaufrance.fr/geosource/srv/fre/keywords?pNewSearch=true&pTypeSearch=1&pMode=searchBox&pKeyword=*&pThesauri=external.theme.sie.typologie.milieu car le service xml.search.keywords sera supprimé dans une version future.
 
@@ -145,11 +146,11 @@ est maintenant (ie. "group" sans "s")
 
 
 
-* Accès aux fiches / Remplacer
+* Accès aux fiches / Remplacer (fait dans OpenData-Services/pom.xml)
  * http://data.eaufrance.fr/geosource/apps/search/#uuid=
  * Par http://data.eaufrance.fr/geosource/srv/eng/catalog.search#/metadata/6d27151b-5a74-4d3c-914e-8df2081bc857
 
-* Publication des fiches / Remplacer
+* Publication des fiches / Remplacer (fait dans CatalogImpl.java)
  * http://data.eaufrance.fr/geosource/srv/fre/metadata.admin?"+droits+"&_1_0=on&uuid=" + id
  * http://data.eaufrance.fr/geosource/srv/fre/metadata.admin?"+droits+"&uuid=" + id
  * par http://data.eaufrance.fr/geosource/srv/fre/md.publish?ids=1074 et http://data.eaufrance.fr/geosource/srv/fre/md.unpublish?ids=1074
@@ -171,7 +172,7 @@ Spécifiquement pour dataEauFrance, consommé par le Front Office (data.eaufranc
 * A remplacer par http://www.data.eaufrance.fr/geosource/srv/fre/rss.search?sortBy=changeDate?georss=simplepoint
 
 
-Note: il y a une redirection.
+Note: il y a une redirection - modif optionnelle.
 
 
 * Spécifiquement pour data BRGM : 
