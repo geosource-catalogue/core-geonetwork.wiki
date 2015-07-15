@@ -1,4 +1,4 @@
-# Compiler l'application
+# Compiler l'applicationg
 
 ## Compiler GéoSource
 
@@ -157,7 +157,7 @@ Dans web.xml
  * Ajouter le servlet mapping pour le noeud
 ```
     <servlet-mapping>
-        <servlet-name>gn-servlet</servlet-name>
+        <servlet-name>spring</servlet-name>
         <url-pattern>/1042/*</url-pattern>
     </servlet-mapping>
 ```
